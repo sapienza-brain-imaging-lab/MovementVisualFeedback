@@ -1,0 +1,58 @@
+Model	Type	Source	Destination	EffectSize	Probability	BMAmean	BMAvariance
+20	SelfConnection	SPL	SPL	0.560965484459097	1	NaN	NaN
+20	SelfConnection	aIPS	aIPS	-0.518787699927938	0.999999999734955	NaN	NaN
+20	SelfConnection	PMv	PMv	0.208668991960165	0.99926959640419	NaN	NaN
+20	SelfConnection	PMd	PMd	-0.370313994198077	0.999999511088208	NaN	NaN
+20	SelfConnection	M1	M1	-0.286990891317196	0.999979455048824	NaN	NaN
+20	Connection	SPL	aIPS	-0.384153431460657	1	NaN	NaN
+20	Connection	SPL	PMd	0.00734850280233205	0.492292285351135	NaN	NaN
+20	Connection	aIPS	SPL	-0.457254624073866	1	NaN	NaN
+20	Connection	aIPS	PMv	-0.856829164547729	1	NaN	NaN
+20	Connection	PMd	SPL	1.24035166391012	1	NaN	NaN
+20	Connection	PMd	PMv	1.28614437731063	1	NaN	NaN
+20	Connection	PMd	M1	-0.824048501523341	1	NaN	NaN
+20	Connection	PMv	aIPS	0.786023624012974	1	NaN	NaN
+20	Connection	PMv	PMd	0.660770958497062	1	NaN	NaN
+20	Connection	PMv	M1	1.16790367997026	1	NaN	NaN
+20	Connection	M1	PMd	-0.765998939146025	1	NaN	NaN
+20	Connection	M1	PMv	-0.657905468373585	1	NaN	NaN
+20	Effect	move_invisible	PMd	0.384598913939152	1	NaN	NaN
+20	Effect	move_invisible	PMv	1.88792423122461	1	NaN	NaN
+20	Effect	stay_visible	SPL	1.04801709873739	1	NaN	NaN
+20	Effect	stay_visible	aIPS	2.35206182699593	1	NaN	NaN
+20	Effect	move_visible	SPL	-0.170821045542693	0.998605191296661	NaN	NaN
+20	Effect	move_visible	aIPS	-0.233566969315715	0.999999908916081	NaN	NaN
+20	Effect	move_visible	PMd	0.323017874085685	0.999999999999484	NaN	NaN
+20	Effect	move_visible	PMv	1.29532076339859	1	NaN	NaN
+20	Modulation	move_invisible	SPL -> PMd	-2.25698511573392	1	NaN	NaN
+20	Modulation	move_invisible	aIPS -> PMv	-2.27955674613576	1	NaN	NaN
+20	Modulation	move_invisible	PMd -> SPL	0.891020213882941	0.999999999999983	NaN	NaN
+20	Modulation	move_invisible	PMv -> aIPS	0.282781315500935	0.999999999999805	NaN	NaN
+20	Modulation	move_invisible	PMd -> M1	-1.11237740751814	0.999999999999912	NaN	NaN
+20	Modulation	move_invisible	PMv -> M1	1.71597818144609	1	NaN	NaN
+20	Modulation	move_invisible	SPL -> SPL	0.914643626427759	0.999999998536643	NaN	NaN
+20	Modulation	move_invisible	aIPS -> aIPS	0.845651723364638	0.999999958523637	NaN	NaN
+20	Modulation	move_invisible	PMd -> PMd	-6.22071555172416	1	NaN	NaN
+20	Modulation	move_invisible	PMv -> PMv	-1.79996802081154	1	NaN	NaN
+20	Modulation	move_invisible	M1 -> M1	1.20346726400419	1	NaN	NaN
+20	Modulation	stay_visible	SPL -> PMd	-0.58503974504917	1	NaN	NaN
+20	Modulation	stay_visible	aIPS -> PMv	2.6326877072631	1	NaN	NaN
+20	Modulation	stay_visible	PMd -> SPL	-4.91894244688616	1	NaN	NaN
+20	Modulation	stay_visible	PMv -> aIPS	-6.35659525733084	1	NaN	NaN
+20	Modulation	stay_visible	PMd -> M1	2.98405983441748	1	NaN	NaN
+20	Modulation	stay_visible	PMv -> M1	-1.82145020544084	1	NaN	NaN
+20	Modulation	stay_visible	SPL -> SPL	-0.551785472170299	0.999995807400185	NaN	NaN
+20	Modulation	stay_visible	aIPS -> aIPS	-4.60093426521789	1	NaN	NaN
+20	Modulation	stay_visible	PMd -> PMd	-0.230728809663541	0.752962175390356	NaN	NaN
+20	Modulation	stay_visible	PMv -> PMv	1.93940023944624	0.999999999979715	NaN	NaN
+20	Modulation	move_visible	SPL -> PMd	-0.976769756277857	1	NaN	NaN
+20	Modulation	move_visible	aIPS -> PMv	-2.24565402036842	1	NaN	NaN
+20	Modulation	move_visible	PMd -> SPL	0.400438535469636	0.999982033179921	NaN	NaN
+20	Modulation	move_visible	PMv -> aIPS	0.0348971319217599	0.8485897824718	NaN	NaN
+20	Modulation	move_visible	PMd -> M1	-1.10515660469541	1	NaN	NaN
+20	Modulation	move_visible	PMv -> M1	0.774730685091858	0.999999999999997	NaN	NaN
+20	Modulation	move_visible	SPL -> SPL	-0.400786727200055	0.999999999999137	NaN	NaN
+20	Modulation	move_visible	aIPS -> aIPS	-0.723314311374202	0.999972385330424	NaN	NaN
+20	Modulation	move_visible	PMd -> PMd	-2.58280035826733	1	NaN	NaN
+20	Modulation	move_visible	PMv -> PMv	-1.74882781758609	1	NaN	NaN
+20	Modulation	move_visible	M1 -> M1	0.45179186851341	0.999999974533901	NaN	NaN

@@ -1,0 +1,1393 @@
+Subject	Type	Source	Destination	Name	EffectSize	Probability	BMAmean	BMAvariance
+01	SelfConnection	SPL	SPL	SPL -> SPL	0.508784908745121	0.999995683222766	NaN	NaN
+01	SelfConnection	aIPS	aIPS	aIPS -> aIPS	-0.454702915152656	0.999868428291475	NaN	NaN
+01	SelfConnection	PMv	PMv	PMv -> PMv	0.69728591123314	0.997150913501202	NaN	NaN
+01	SelfConnection	PMd	PMd	PMd -> PMd	-1.00085734960591	0.999999973562923	NaN	NaN
+01	SelfConnection	M1	M1	M1 -> M1	0.000894277192607346	0.986232320298379	NaN	NaN
+01	Connection	SPL	aIPS	SPL -> aIPS	-0.0418794728452407	0.794294640531745	NaN	NaN
+01	Connection	SPL	PMd	SPL -> PMd	0.0550310160842375	0.721984673278151	NaN	NaN
+01	Connection	aIPS	SPL	aIPS -> SPL	0.687711052833414	0.999999999999992	NaN	NaN
+01	Connection	aIPS	PMv	aIPS -> PMv	0.930621948539976	1	NaN	NaN
+01	Connection	PMd	SPL	PMd -> SPL	0.236785543348498	0.93373490311085	NaN	NaN
+01	Connection	PMd	PMv	PMd -> PMv	0.0609541616089238	0.48243466687273	NaN	NaN
+01	Connection	PMd	M1	PMd -> M1	1.04173749716178	1	NaN	NaN
+01	Connection	PMv	aIPS	PMv -> aIPS	-1.43054501451865	1	NaN	NaN
+01	Connection	PMv	PMd	PMv -> PMd	-1.39067547558441	1	NaN	NaN
+01	Connection	PMv	M1	PMv -> M1	-1.27135054624616	1	NaN	NaN
+01	Connection	M1	PMd	M1 -> PMd	-0.144947148507522	0.999999962938569	NaN	NaN
+01	Connection	M1	PMv	M1 -> PMv	-0.593215211192132	1	NaN	NaN
+01	Effect	move	SPL	move -> SPL	0.470921372625819	0.999337784283262	NaN	NaN
+01	Effect	move	aIPS	move -> aIPS	1.36031896468938	1	NaN	NaN
+01	Effect	move	PMd	move -> PMd	1.05060893935078	1	NaN	NaN
+01	Effect	move	PMv	move -> PMv	0.324740827213659	0.695111309956426	NaN	NaN
+01	Effect	visible	SPL	visible -> SPL	0.166005807198262	0.999888446237331	NaN	NaN
+01	Effect	visible	aIPS	visible -> aIPS	0.502005911297301	0.999999999992874	NaN	NaN
+01	Effect	visible	PMd	visible -> PMd	0.267949857148609	1	NaN	NaN
+01	Effect	visible	PMv	visible -> PMv	0.0555160664810309	0.991628036923727	NaN	NaN
+01	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	0.065901220581313	0.921771395946249	NaN	NaN
+01	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	-0.400930992647291	0.994031395182099	NaN	NaN
+01	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	-0.477921800200763	0.99272558698343	NaN	NaN
+01	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	-0.121131180807011	0.996009981280633	NaN	NaN
+01	Modulation	move	PMd -> M1	move -> (PMd -> M1)	0.912189398228129	0.999159341066113	NaN	NaN
+01	Modulation	move	PMv -> M1	move -> (PMv -> M1)	1.56421645161153	0.773469083354936	NaN	NaN
+01	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	0.550003583775005	0.889479752461647	NaN	NaN
+01	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-0.710747507440367	0.998335370947449	NaN	NaN
+01	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-1.53128624745508	0.712670974226197	NaN	NaN
+01	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-1.02586560311538	0.999999932767642	NaN	NaN
+01	Modulation	move	M1 -> M1	move -> (M1 -> M1)	2.20187127391235	0.994158482225577	NaN	NaN
+01	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	0.145031223251385	0.706660720835181	NaN	NaN
+01	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	-0.475886086757882	0.999995898200668	NaN	NaN
+01	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	0.0217910715186981	0.575159206760199	NaN	NaN
+01	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	-0.786782756710877	0.999309065741299	NaN	NaN
+01	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	-0.0548979864282245	0.54274373743988	NaN	NaN
+01	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	0.63436548345405	0.592935125908624	NaN	NaN
+01	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	0.0597905081677276	0.696414450966399	NaN	NaN
+01	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-0.874105853759841	0.661103287205409	NaN	NaN
+01	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-1.3044056779605	0.999994299728649	NaN	NaN
+01	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-0.607960321735733	0.883621075916653	NaN	NaN
+01	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-0.230513037904011	0.824139372602606	NaN	NaN
+01	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	-0.00148304837478141	0.898625397622903	NaN	NaN
+01	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	0.533572210932609	0.976342916027146	NaN	NaN
+01	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-0.199172734010699	0.776868764564571	NaN	NaN
+01	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	0.579782100473851	0.999736847151655	NaN	NaN
+01	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	-0.435510974254297	0.943533911081007	NaN	NaN
+01	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	-0.4446435359481	0.860377301333039	NaN	NaN
+01	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	-0.12895661098559	0.534671623059627	NaN	NaN
+01	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	1.21020614753738	0.951684018496139	NaN	NaN
+01	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	2.52770705423986	0.998298081684269	NaN	NaN
+01	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.06111551334944	0.884212086855959	NaN	NaN
+01	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	0.656416711374173	0.814413299140753	NaN	NaN
+02	SelfConnection	SPL	SPL	SPL -> SPL	0.0763405818816111	0.999902682396193	NaN	NaN
+02	SelfConnection	aIPS	aIPS	aIPS -> aIPS	0.733296198759762	0.999999988753713	NaN	NaN
+02	SelfConnection	PMv	PMv	PMv -> PMv	0.79117750878189	0.998760638175991	NaN	NaN
+02	SelfConnection	PMd	PMd	PMd -> PMd	0.61776808312085	0.999924889743701	NaN	NaN
+02	SelfConnection	M1	M1	M1 -> M1	-0.12050003405587	0.992940718020106	NaN	NaN
+02	Connection	SPL	aIPS	SPL -> aIPS	0.262583865762861	0.999947675792147	NaN	NaN
+02	Connection	SPL	PMd	SPL -> PMd	0.895910906268267	1	NaN	NaN
+02	Connection	aIPS	SPL	aIPS -> SPL	-0.147018444340384	0.970316549296786	NaN	NaN
+02	Connection	aIPS	PMv	aIPS -> PMv	-1.59034915400283	1	NaN	NaN
+02	Connection	PMd	SPL	PMd -> SPL	0.824068958177571	1	NaN	NaN
+02	Connection	PMd	PMv	PMd -> PMv	2.19709115021176	1	NaN	NaN
+02	Connection	PMd	M1	PMd -> M1	0.0727673500828865	0.890266286170635	NaN	NaN
+02	Connection	PMv	aIPS	PMv -> aIPS	1.11146392897014	1	NaN	NaN
+02	Connection	PMv	PMd	PMv -> PMd	0.778417113354965	0.99999999999681	NaN	NaN
+02	Connection	PMv	M1	PMv -> M1	0.599749333746169	1	NaN	NaN
+02	Connection	M1	PMd	M1 -> PMd	-0.734456954490668	1	NaN	NaN
+02	Connection	M1	PMv	M1 -> PMv	-0.18986582301879	0.920695152849486	NaN	NaN
+02	Effect	move	SPL	move -> SPL	-0.507667033127191	0.987908274056738	NaN	NaN
+02	Effect	move	aIPS	move -> aIPS	-1.47212978063793	0.999999999999997	NaN	NaN
+02	Effect	move	PMd	move -> PMd	4.53016793942263	1	NaN	NaN
+02	Effect	move	PMv	move -> PMv	0.488297917281964	0.999919896600616	NaN	NaN
+02	Effect	visible	SPL	visible -> SPL	-0.0782320211214254	0.983777929196002	NaN	NaN
+02	Effect	visible	aIPS	visible -> aIPS	-1.16017874272957	1	NaN	NaN
+02	Effect	visible	PMd	visible -> PMd	0.256406133371577	0.973297456211168	NaN	NaN
+02	Effect	visible	PMv	visible -> PMv	0.66034060427486	0.993601184953585	NaN	NaN
+02	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-6.00159484913654	1	NaN	NaN
+02	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	-0.462654744781451	0.999995241289483	NaN	NaN
+02	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	1.19035314733864	1	NaN	NaN
+02	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	-0.328576552711025	0.999974761166466	NaN	NaN
+02	Modulation	move	PMd -> M1	move -> (PMd -> M1)	1.93148985817219	0.999993660078164	NaN	NaN
+02	Modulation	move	PMv -> M1	move -> (PMv -> M1)	-0.431393141358086	0.572204306095265	NaN	NaN
+02	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	1.66836337961696	0.999999997307629	NaN	NaN
+02	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-1.45547249979589	1	NaN	NaN
+02	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-2.42947983055932	1	NaN	NaN
+02	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-0.687113136646227	0.820191587733119	NaN	NaN
+02	Modulation	move	M1 -> M1	move -> (M1 -> M1)	2.02148899118584	0.999937483158222	NaN	NaN
+02	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-1.79745853646261	0.972266813317933	NaN	NaN
+02	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	-1.52441482932488	0.999999999911314	NaN	NaN
+02	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	0.136368587669027	0.765746112872894	NaN	NaN
+02	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	0.2939920247512	0.999999999999216	NaN	NaN
+02	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	0.729672798277913	0.999999999961892	NaN	NaN
+02	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	-1.05894517526444	1	NaN	NaN
+02	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	0.122067791419355	0.930151930737512	NaN	NaN
+02	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-0.712262259472717	0.999999913324626	NaN	NaN
+02	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-2.02070215771145	0.816848652485965	NaN	NaN
+02	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-1.45632986717166	0.972064957824445	NaN	NaN
+02	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-0.540082410567827	0.931176835450706	NaN	NaN
+02	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	2.93104445845431	0.999989539424404	NaN	NaN
+02	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	2.11143207548984	1	NaN	NaN
+02	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	0.108027914202585	0.982409750601612	NaN	NaN
+02	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-0.106613688191733	0.999631006774431	NaN	NaN
+02	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	0.285936138907532	0.753465619409118	NaN	NaN
+02	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	0.156804462639029	0.923735071946819	NaN	NaN
+02	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	-0.381022255698776	0.696163447352237	NaN	NaN
+02	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	0.776410223349533	0.999999999023973	NaN	NaN
+02	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	1.81975582401409	0.948824003791195	NaN	NaN
+02	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.62043606531444	0.99999999237329	NaN	NaN
+02	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	0.498153812564028	0.891118087858286	NaN	NaN
+03	SelfConnection	SPL	SPL	SPL -> SPL	0.452852351547738	0.999922793183356	NaN	NaN
+03	SelfConnection	aIPS	aIPS	aIPS -> aIPS	-0.0190374716425492	0.950377684833535	NaN	NaN
+03	SelfConnection	PMv	PMv	PMv -> PMv	0.511846475378756	0.73054023801892	NaN	NaN
+03	SelfConnection	PMd	PMd	PMd -> PMd	-0.0673439634249918	0.80335174428393	NaN	NaN
+03	SelfConnection	M1	M1	M1 -> M1	0.273296642293014	0.986739367369142	NaN	NaN
+03	Connection	SPL	aIPS	SPL -> aIPS	-0.141088386351296	0.999997018132921	NaN	NaN
+03	Connection	SPL	PMd	SPL -> PMd	0.0272655296594496	0.732373053911992	NaN	NaN
+03	Connection	aIPS	SPL	aIPS -> SPL	0.226964089746172	0.999999389637494	NaN	NaN
+03	Connection	aIPS	PMv	aIPS -> PMv	-0.940700791616762	1	NaN	NaN
+03	Connection	PMd	SPL	PMd -> SPL	0.290349068403333	0.99310845002812	NaN	NaN
+03	Connection	PMd	PMv	PMd -> PMv	1.23963280520369	1	NaN	NaN
+03	Connection	PMd	M1	PMd -> M1	0.378230668096941	0.997190844483201	NaN	NaN
+03	Connection	PMv	aIPS	PMv -> aIPS	0.347586001332737	0.999999491018439	NaN	NaN
+03	Connection	PMv	PMd	PMv -> PMd	0.624598305777521	1	NaN	NaN
+03	Connection	PMv	M1	PMv -> M1	0.72257622677985	1	NaN	NaN
+03	Connection	M1	PMd	M1 -> PMd	-0.0381418542525697	0.998386579712955	NaN	NaN
+03	Connection	M1	PMv	M1 -> PMv	-0.265374520866467	0.999999903025585	NaN	NaN
+03	Effect	move	SPL	move -> SPL	0.327764174900165	0.999708653238211	NaN	NaN
+03	Effect	move	aIPS	move -> aIPS	-0.154802747087474	0.977180389010991	NaN	NaN
+03	Effect	move	PMd	move -> PMd	-0.0538931741404083	0.8934346052338	NaN	NaN
+03	Effect	move	PMv	move -> PMv	1.22012357185567	0.999999999997478	NaN	NaN
+03	Effect	visible	SPL	visible -> SPL	0.136766838957684	0.988540282432193	NaN	NaN
+03	Effect	visible	aIPS	visible -> aIPS	-0.233281059818303	0.99971056139966	NaN	NaN
+03	Effect	visible	PMd	visible -> PMd	-0.127067474668926	0.932230575253965	NaN	NaN
+03	Effect	visible	PMv	visible -> PMv	0.912811841636486	0.999999999999591	NaN	NaN
+03	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-0.378694615256704	0.995960506503193	NaN	NaN
+03	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	-0.193673448338768	0.937708848705077	NaN	NaN
+03	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	0.720443367624714	0.990917997856527	NaN	NaN
+03	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	0.619820342421896	0.999997856376594	NaN	NaN
+03	Modulation	move	PMd -> M1	move -> (PMd -> M1)	-0.360337465675785	0.747723843408377	NaN	NaN
+03	Modulation	move	PMv -> M1	move -> (PMv -> M1)	0.215384449557279	0.99691717495839	NaN	NaN
+03	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	0.888265472937768	0.976400837382591	NaN	NaN
+03	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-1.15436853885435	0.999997777444148	NaN	NaN
+03	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-1.73785561373015	1	NaN	NaN
+03	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-0.544472286861081	0.989400514791178	NaN	NaN
+03	Modulation	move	M1 -> M1	move -> (M1 -> M1)	-0.745894129353448	0.999999550525281	NaN	NaN
+03	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-0.284262645747362	0.99999985799376	NaN	NaN
+03	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	-1.47894542005566	0.999999974823069	NaN	NaN
+03	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	0.291209594412299	0.999640883044687	NaN	NaN
+03	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	0.646992091640517	0.999999997592547	NaN	NaN
+03	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	0.660066541132852	0.999999780094683	NaN	NaN
+03	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	-1.07191877839625	0.999999999999759	NaN	NaN
+03	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	-0.678483132348916	0.999988930342082	NaN	NaN
+03	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-1.64197721662016	0.999999998122883	NaN	NaN
+03	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-2.08926144639474	1	NaN	NaN
+03	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-1.32492550033129	0.748819142519845	NaN	NaN
+03	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-0.913676472033218	0.990773216817687	NaN	NaN
+03	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	0.440376184363145	0.901203259916858	NaN	NaN
+03	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	1.26144671671827	0.999999829789672	NaN	NaN
+03	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-0.544782912196361	0.54618542692173	NaN	NaN
+03	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-0.713143681661013	0.999999999989587	NaN	NaN
+03	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	-0.378763253212753	0.901272754726733	NaN	NaN
+03	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	0.51822234443661	0.999989641277654	NaN	NaN
+03	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	0.44106078554445	0.993727172810117	NaN	NaN
+03	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	1.07944680167677	0.999992722817442	NaN	NaN
+03	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	2.38679820612167	1	NaN	NaN
+03	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.51441284816639	0.995638074596793	NaN	NaN
+03	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	1.50558619580972	0.999492583060702	NaN	NaN
+04	SelfConnection	SPL	SPL	SPL -> SPL	0.627574493722415	0.999999999999994	NaN	NaN
+04	SelfConnection	aIPS	aIPS	aIPS -> aIPS	0.101080326016587	0.910450593201353	NaN	NaN
+04	SelfConnection	PMv	PMv	PMv -> PMv	0.968787201926496	0.97786321209293	NaN	NaN
+04	SelfConnection	PMd	PMd	PMd -> PMd	0.310154590278981	0.770050758682318	NaN	NaN
+04	SelfConnection	M1	M1	M1 -> M1	-0.0647339537520816	0.75099791788539	NaN	NaN
+04	Connection	SPL	aIPS	SPL -> aIPS	-0.891888416363997	1	NaN	NaN
+04	Connection	SPL	PMd	SPL -> PMd	0.452991429386051	0.99999994906828	NaN	NaN
+04	Connection	aIPS	SPL	aIPS -> SPL	-0.552193992171422	1	NaN	NaN
+04	Connection	aIPS	PMv	aIPS -> PMv	-0.332147472056304	0.999999878825502	NaN	NaN
+04	Connection	PMd	SPL	PMd -> SPL	0.322190020025758	1	NaN	NaN
+04	Connection	PMd	PMv	PMd -> PMv	1.08834302768087	1	NaN	NaN
+04	Connection	PMd	M1	PMd -> M1	0.178493072200374	0.977025690039918	NaN	NaN
+04	Connection	PMv	aIPS	PMv -> aIPS	0.595004482314107	1	NaN	NaN
+04	Connection	PMv	PMd	PMv -> PMd	0.78393217584826	1	NaN	NaN
+04	Connection	PMv	M1	PMv -> M1	0.0876929421555566	0.91220646783996	NaN	NaN
+04	Connection	M1	PMd	M1 -> PMd	0.0295142687500589	0.971029177020073	NaN	NaN
+04	Connection	M1	PMv	M1 -> PMv	-0.92474862616449	1	NaN	NaN
+04	Effect	move	SPL	move -> SPL	0.40729124780476	0.99999999966281	NaN	NaN
+04	Effect	move	aIPS	move -> aIPS	0.0715834448407275	0.957346744884751	NaN	NaN
+04	Effect	move	PMd	move -> PMd	0.0790959661244548	0.569017805472317	NaN	NaN
+04	Effect	move	PMv	move -> PMv	1.50755465095246	1	NaN	NaN
+04	Effect	visible	SPL	visible -> SPL	0.279310024069183	0.999999999999768	NaN	NaN
+04	Effect	visible	aIPS	visible -> aIPS	0.488678472832719	1	NaN	NaN
+04	Effect	visible	PMd	visible -> PMd	0.764533283422701	1	NaN	NaN
+04	Effect	visible	PMv	visible -> PMv	-0.0378452803560595	0.728267419353071	NaN	NaN
+04	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-2.23887828674083	1	NaN	NaN
+04	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	-3.63515609406624	1	NaN	NaN
+04	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	0.815908087598777	0.999999957192619	NaN	NaN
+04	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	0.0292965545539071	0.844102895848491	NaN	NaN
+04	Modulation	move	PMd -> M1	move -> (PMd -> M1)	-1.00054353210978	0.999999763344249	NaN	NaN
+04	Modulation	move	PMv -> M1	move -> (PMv -> M1)	2.34827069200768	1	NaN	NaN
+04	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	0.212806084716578	0.829098009841162	NaN	NaN
+04	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-1.53962778588539	0.999996168382492	NaN	NaN
+04	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-1.28092189668647	0.999996435559624	NaN	NaN
+04	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-1.71414574634621	1	NaN	NaN
+04	Modulation	move	M1 -> M1	move -> (M1 -> M1)	2.45298132303343	0.999999480033648	NaN	NaN
+04	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-3.36670801816915	1	NaN	NaN
+04	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	-1.52394835195061	0.999999994231978	NaN	NaN
+04	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	1.01969023705087	0.999999999999182	NaN	NaN
+04	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	0.183521463386788	0.985116397116147	NaN	NaN
+04	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	-0.691387220616041	0.999999999635811	NaN	NaN
+04	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	0.938673920914955	0.999999999999986	NaN	NaN
+04	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	-0.136993012257212	0.688698070551215	NaN	NaN
+04	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-0.870058359411541	0.547659744112398	NaN	NaN
+04	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-2.62610011744268	1	NaN	NaN
+04	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-1.3352880800309	1	NaN	NaN
+04	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	0.300500362915819	0.999994291194664	NaN	NaN
+04	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	2.00997430817454	0.999987219899025	NaN	NaN
+04	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	1.61097023723203	0.999999944998601	NaN	NaN
+04	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	0.243314538530119	0.999862411885907	NaN	NaN
+04	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-0.0219526399240829	0.615656766404685	NaN	NaN
+04	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	-0.694268030888113	0.637321466141109	NaN	NaN
+04	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	0.35293675026878	0.975601245872026	NaN	NaN
+04	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	0.901668631595841	0.999999999982308	NaN	NaN
+04	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	1.25670987412207	0.993449959394684	NaN	NaN
+04	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	1.09632375796226	0.772977104700664	NaN	NaN
+04	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.28689250381308	0.999999999833264	NaN	NaN
+04	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	1.09255933521148	0.936538109306943	NaN	NaN
+05	SelfConnection	SPL	SPL	SPL -> SPL	0.31934543257271	0.999998867377842	NaN	NaN
+05	SelfConnection	aIPS	aIPS	aIPS -> aIPS	1.47823020048998	1	NaN	NaN
+05	SelfConnection	PMv	PMv	PMv -> PMv	0.170717706554206	0.977791771267462	NaN	NaN
+05	SelfConnection	PMd	PMd	PMd -> PMd	0.830478444304536	0.999999999999752	NaN	NaN
+05	SelfConnection	M1	M1	M1 -> M1	-0.195369438136234	0.860862177083406	NaN	NaN
+05	Connection	SPL	aIPS	SPL -> aIPS	1.06527404691531	1	NaN	NaN
+05	Connection	SPL	PMd	SPL -> PMd	0.0590438052380808	0.761026377134846	NaN	NaN
+05	Connection	aIPS	SPL	aIPS -> SPL	-0.910598413886147	1	NaN	NaN
+05	Connection	aIPS	PMv	aIPS -> PMv	-0.408757484773001	0.998696068000117	NaN	NaN
+05	Connection	PMd	SPL	PMd -> SPL	1.19946346460057	0.999999998658	NaN	NaN
+05	Connection	PMd	PMv	PMd -> PMv	1.05672987700041	1	NaN	NaN
+05	Connection	PMd	M1	PMd -> M1	0.656664866693093	0.988347188029312	NaN	NaN
+05	Connection	PMv	aIPS	PMv -> aIPS	0.647062635174665	0.999506958186308	NaN	NaN
+05	Connection	PMv	PMd	PMv -> PMd	0.40939851200308	0.999805962780788	NaN	NaN
+05	Connection	PMv	M1	PMv -> M1	-0.551761678659168	0.999970415835865	NaN	NaN
+05	Connection	M1	PMd	M1 -> PMd	-0.255139405581479	0.999999998322432	NaN	NaN
+05	Connection	M1	PMv	M1 -> PMv	-0.107940531371323	0.994868609636318	NaN	NaN
+05	Effect	move	SPL	move -> SPL	-0.2430715388132	0.986614143916719	NaN	NaN
+05	Effect	move	aIPS	move -> aIPS	0.987651474786842	0.999999913178396	NaN	NaN
+05	Effect	move	PMd	move -> PMd	3.35880473481257	0.999999999061164	NaN	NaN
+05	Effect	move	PMv	move -> PMv	-0.417616749227981	0.969723326332743	NaN	NaN
+05	Effect	visible	SPL	visible -> SPL	-0.310511907240346	0.877303737467242	NaN	NaN
+05	Effect	visible	aIPS	visible -> aIPS	0.0931509307888511	0.941998645081477	NaN	NaN
+05	Effect	visible	PMd	visible -> PMd	2.35705412746699	0.999999999999694	NaN	NaN
+05	Effect	visible	PMv	visible -> PMv	-0.402945128104788	0.999999121947268	NaN	NaN
+05	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-3.35638778187242	1	NaN	NaN
+05	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	0.236972376720565	0.99612152049533	NaN	NaN
+05	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	0.503415327368922	0.999999999998718	NaN	NaN
+05	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	-2.62404059876828	1	NaN	NaN
+05	Modulation	move	PMd -> M1	move -> (PMd -> M1)	2.29346928235869	1	NaN	NaN
+05	Modulation	move	PMv -> M1	move -> (PMv -> M1)	-0.899783421133236	0.999999995368871	NaN	NaN
+05	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	0.0361758614893274	0.991938034656932	NaN	NaN
+05	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-1.13975016509638	1	NaN	NaN
+05	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-2.35918581946988	1	NaN	NaN
+05	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-0.309655403112741	0.681078857315656	NaN	NaN
+05	Modulation	move	M1 -> M1	move -> (M1 -> M1)	1.77959931307503	0.983521718843158	NaN	NaN
+05	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-3.42295396102736	1	NaN	NaN
+05	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	0.294570188367223	0.999874867653856	NaN	NaN
+05	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	0.92373872331678	0.999999997855971	NaN	NaN
+05	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	0.0649321836698903	0.938734339349924	NaN	NaN
+05	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	-0.36374315065692	0.628943526459717	NaN	NaN
+05	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	0.366135233299667	0.854060045747141	NaN	NaN
+05	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	-0.106767293093504	0.583441195468445	NaN	NaN
+05	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-0.532845518518219	0.99059267009839	NaN	NaN
+05	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-2.46000048726967	0.999999999999978	NaN	NaN
+05	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-0.867691290629115	0.887969521426513	NaN	NaN
+05	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-0.455888516390875	0.895090223325277	NaN	NaN
+05	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	3.39246593169505	1	NaN	NaN
+05	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	0.349982564493656	0.925080666640055	NaN	NaN
+05	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-1.14815081837751	0.999999999999538	NaN	NaN
+05	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-0.462223597260269	0.987487879423949	NaN	NaN
+05	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	-0.136353810534765	0.999055308072922	NaN	NaN
+05	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	0.0830498557360899	0.960176401496748	NaN	NaN
+05	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	-0.509587287809894	0.999949758280107	NaN	NaN
+05	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	0.17080521473664	0.998931469431007	NaN	NaN
+05	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	3.16503186254319	1	NaN	NaN
+05	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.44630165938089	0.84533509699698	NaN	NaN
+05	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	0.238741732182426	0.965859482956595	NaN	NaN
+06	SelfConnection	SPL	SPL	SPL -> SPL	0.610354034559705	1	NaN	NaN
+06	SelfConnection	aIPS	aIPS	aIPS -> aIPS	1.19478072028366	0.999999989229904	NaN	NaN
+06	SelfConnection	PMv	PMv	PMv -> PMv	0.171587534493015	0.987184922784857	NaN	NaN
+06	SelfConnection	PMd	PMd	PMd -> PMd	0.388011161920322	0.921189950288751	NaN	NaN
+06	SelfConnection	M1	M1	M1 -> M1	0.184170547579602	0.987827539426574	NaN	NaN
+06	Connection	SPL	aIPS	SPL -> aIPS	0.898788700901699	1	NaN	NaN
+06	Connection	SPL	PMd	SPL -> PMd	-1.24846098587899	0.999999999688355	NaN	NaN
+06	Connection	aIPS	SPL	aIPS -> SPL	-0.018101086831361	0.509115495459875	NaN	NaN
+06	Connection	aIPS	PMv	aIPS -> PMv	-0.0209501951413895	0.682730040194632	NaN	NaN
+06	Connection	PMd	SPL	PMd -> SPL	0.644235752063278	1	NaN	NaN
+06	Connection	PMd	PMv	PMd -> PMv	0.670616327194577	1	NaN	NaN
+06	Connection	PMd	M1	PMd -> M1	1.05811297535017	0.999999999999977	NaN	NaN
+06	Connection	PMv	aIPS	PMv -> aIPS	0.0829170481674982	0.878279633461227	NaN	NaN
+06	Connection	PMv	PMd	PMv -> PMd	-0.633467695630886	0.999999999756951	NaN	NaN
+06	Connection	PMv	M1	PMv -> M1	-1.2815951867278	0.999999999999834	NaN	NaN
+06	Connection	M1	PMd	M1 -> PMd	0.550024814593822	0.999998542358753	NaN	NaN
+06	Connection	M1	PMv	M1 -> PMv	-0.250836120677073	0.999999999999955	NaN	NaN
+06	Effect	move	SPL	move -> SPL	-0.586720120690718	0.999419690612654	NaN	NaN
+06	Effect	move	aIPS	move -> aIPS	2.60959689216651	0.999999499217243	NaN	NaN
+06	Effect	move	PMd	move -> PMd	6.11765360472776	1	NaN	NaN
+06	Effect	move	PMv	move -> PMv	-3.08295753221336	1	NaN	NaN
+06	Effect	visible	SPL	visible -> SPL	-0.39073902095863	0.99999819592494	NaN	NaN
+06	Effect	visible	aIPS	visible -> aIPS	-0.036994574324837	0.947758803143579	NaN	NaN
+06	Effect	visible	PMd	visible -> PMd	3.04490990881858	0.999999999999658	NaN	NaN
+06	Effect	visible	PMv	visible -> PMv	0.372854271770229	0.999741450293022	NaN	NaN
+06	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-4.48562474053582	1	NaN	NaN
+06	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	2.59723910393548	1	NaN	NaN
+06	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	0.644281939491973	0.999999999992865	NaN	NaN
+06	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	-3.14469008692374	1	NaN	NaN
+06	Modulation	move	PMd -> M1	move -> (PMd -> M1)	2.68349561901396	0.999999999817884	NaN	NaN
+06	Modulation	move	PMv -> M1	move -> (PMv -> M1)	-0.808657941516465	0.999943065811782	NaN	NaN
+06	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	0.101693583147534	0.703811527185686	NaN	NaN
+06	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-1.47747778574155	0.99999999999994	NaN	NaN
+06	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-2.5701225936893	0.999999999999999	NaN	NaN
+06	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-0.430895210390908	0.942570727361536	NaN	NaN
+06	Modulation	move	M1 -> M1	move -> (M1 -> M1)	1.22956406019675	0.595217818954871	NaN	NaN
+06	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-2.03518085855462	0.999999999999942	NaN	NaN
+06	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	-0.600164470829463	0.999999949514361	NaN	NaN
+06	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	1.04158770774105	0.999999999999953	NaN	NaN
+06	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	0.527038633052378	0.870268819866591	NaN	NaN
+06	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	-0.464723879526944	0.878241048936853	NaN	NaN
+06	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	0.69324922231103	0.96713268476011	NaN	NaN
+06	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	-0.213214030577952	0.998350132236984	NaN	NaN
+06	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-0.545669532925364	0.928462946999151	NaN	NaN
+06	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-2.97112719695204	0.99999999997316	NaN	NaN
+06	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-0.731359766482904	0.948671246461686	NaN	NaN
+06	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	0.2219733691493	0.867569957470246	NaN	NaN
+06	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	2.1943713728235	1	NaN	NaN
+06	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	0.596070076669927	0.94783640680106	NaN	NaN
+06	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-1.29617950883507	1	NaN	NaN
+06	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-0.655669180815418	0.988713411202209	NaN	NaN
+06	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	-0.507891333892981	0.997465847363699	NaN	NaN
+06	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	0.358577235833996	0.717038390952681	NaN	NaN
+06	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	-0.470013301917387	0.970870908768236	NaN	NaN
+06	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	0.224180853393545	0.984310886603603	NaN	NaN
+06	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	3.7074061140693	1	NaN	NaN
+06	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.26900478313734	0.841699922104778	NaN	NaN
+06	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	0.726535160204931	0.783016699934952	NaN	NaN
+07	SelfConnection	SPL	SPL	SPL -> SPL	0.336089425144913	0.660221555055878	NaN	NaN
+07	SelfConnection	aIPS	aIPS	aIPS -> aIPS	-0.1348142681334	0.953352113435782	NaN	NaN
+07	SelfConnection	PMv	PMv	PMv -> PMv	0.83987158802838	0.991655853178325	NaN	NaN
+07	SelfConnection	PMd	PMd	PMd -> PMd	0.88806094880672	0.99999417657472	NaN	NaN
+07	SelfConnection	M1	M1	M1 -> M1	0.157530003158412	0.989558697938965	NaN	NaN
+07	Connection	SPL	aIPS	SPL -> aIPS	-0.277349013023507	1	NaN	NaN
+07	Connection	SPL	PMd	SPL -> PMd	0.0976968874711503	0.441717842962426	NaN	NaN
+07	Connection	aIPS	SPL	aIPS -> SPL	0.384016862009654	1	NaN	NaN
+07	Connection	aIPS	PMv	aIPS -> PMv	-0.57821102764181	1	NaN	NaN
+07	Connection	PMd	SPL	PMd -> SPL	0.0406278046941344	0.753668448784978	NaN	NaN
+07	Connection	PMd	PMv	PMd -> PMv	-0.0754436232678551	0.99085313174589	NaN	NaN
+07	Connection	PMd	M1	PMd -> M1	0.684930535227776	0.594571860284176	NaN	NaN
+07	Connection	PMv	aIPS	PMv -> aIPS	-1.15328931240498	1	NaN	NaN
+07	Connection	PMv	PMd	PMv -> PMd	-0.442412149586909	1	NaN	NaN
+07	Connection	PMv	M1	PMv -> M1	-2.79086255598034	1	NaN	NaN
+07	Connection	M1	PMd	M1 -> PMd	0.0559381683338815	0.888787184483936	NaN	NaN
+07	Connection	M1	PMv	M1 -> PMv	0.0600844558305717	0.999740756237602	NaN	NaN
+07	Effect	move	SPL	move -> SPL	0.699643979307663	0.999999999951921	NaN	NaN
+07	Effect	move	aIPS	move -> aIPS	1.03946535739111	0.999999977590953	NaN	NaN
+07	Effect	move	PMd	move -> PMd	0.584352125221324	0.999999999999999	NaN	NaN
+07	Effect	move	PMv	move -> PMv	0.895363313863637	0.999997425305013	NaN	NaN
+07	Effect	visible	SPL	visible -> SPL	0.387583247117749	0.999987817103682	NaN	NaN
+07	Effect	visible	aIPS	visible -> aIPS	0.572294935889038	0.999979580708119	NaN	NaN
+07	Effect	visible	PMd	visible -> PMd	0.262760477954054	0.999996200734228	NaN	NaN
+07	Effect	visible	PMv	visible -> PMv	0.622779343921933	0.999999661703915	NaN	NaN
+07	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-1.05152514646984	0.999519471562349	NaN	NaN
+07	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	0.608504509181825	0.963947529837527	NaN	NaN
+07	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	-1.39785008485612	0.999999999999964	NaN	NaN
+07	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	-0.540785621462406	0.999378726312197	NaN	NaN
+07	Modulation	move	PMd -> M1	move -> (PMd -> M1)	1.74901913128514	0.978524706133804	NaN	NaN
+07	Modulation	move	PMv -> M1	move -> (PMv -> M1)	4.1007635047682	0.999999997872772	NaN	NaN
+07	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	0.0500135135769447	0.534155134705762	NaN	NaN
+07	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-1.51825763622276	0.690807542863366	NaN	NaN
+07	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-2.86436622143181	0.98343883661148	NaN	NaN
+07	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-0.401450503330627	0.995072907845208	NaN	NaN
+07	Modulation	move	M1 -> M1	move -> (M1 -> M1)	1.9386750567925	0.999838088596066	NaN	NaN
+07	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	0.505186580236965	0.978242677503544	NaN	NaN
+07	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	0.32125269332923	0.861632529793135	NaN	NaN
+07	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	-0.341506284603167	0.999999779861581	NaN	NaN
+07	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	0.807450940503087	0.638960021653773	NaN	NaN
+07	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	0.997755723635207	0.999999709992442	NaN	NaN
+07	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	1.39813966635229	0.549505115205658	NaN	NaN
+07	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	-0.034356440560038	0.745834226036781	NaN	NaN
+07	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-0.307899287974234	0.928724639071642	NaN	NaN
+07	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-1.33655247140052	0.637857959909075	NaN	NaN
+07	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-0.861867304381325	0.928702388431155	NaN	NaN
+07	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-0.43797685156216	0.681794503472393	NaN	NaN
+07	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	0.0284141402963725	0.772182220702465	NaN	NaN
+07	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	-0.217751891323016	0.832785902506799	NaN	NaN
+07	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-0.819884610623253	0.98074251205819	NaN	NaN
+07	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-1.18657923233938	0.985777699525477	NaN	NaN
+07	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	-0.852234969700848	0.87948332233421	NaN	NaN
+07	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	-1.95274544608231	0.996379505745683	NaN	NaN
+07	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	-1.09863933727192	0.999605233022714	NaN	NaN
+07	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	-0.200718820453422	0.992578156234998	NaN	NaN
+07	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	1.69141585916782	0.969927406892894	NaN	NaN
+07	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	0.849612033129073	0.771842779954424	NaN	NaN
+07	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	1.5986539026331	0.984719728219408	NaN	NaN
+08	SelfConnection	SPL	SPL	SPL -> SPL	0.449997549373254	0.999169899326373	NaN	NaN
+08	SelfConnection	aIPS	aIPS	aIPS -> aIPS	-0.019237096058433	0.999998636734399	NaN	NaN
+08	SelfConnection	PMv	PMv	PMv -> PMv	0.704417995694699	0.999727765279659	NaN	NaN
+08	SelfConnection	PMd	PMd	PMd -> PMd	-0.0359019173265691	0.756929760790403	NaN	NaN
+08	SelfConnection	M1	M1	M1 -> M1	-0.132006085417831	0.980153019047982	NaN	NaN
+08	Connection	SPL	aIPS	SPL -> aIPS	0.859307363886749	1	NaN	NaN
+08	Connection	SPL	PMd	SPL -> PMd	0.849154086007385	1	NaN	NaN
+08	Connection	aIPS	SPL	aIPS -> SPL	-0.110393068243526	0.590303346914497	NaN	NaN
+08	Connection	aIPS	PMv	aIPS -> PMv	-0.571420549111336	1	NaN	NaN
+08	Connection	PMd	SPL	PMd -> SPL	1.03983095092778	1	NaN	NaN
+08	Connection	PMd	PMv	PMd -> PMv	1.06824375944014	1	NaN	NaN
+08	Connection	PMd	M1	PMd -> M1	0.480837663586854	1	NaN	NaN
+08	Connection	PMv	aIPS	PMv -> aIPS	-2.00269541054437	1	NaN	NaN
+08	Connection	PMv	PMd	PMv -> PMd	-1.23874731453953	1	NaN	NaN
+08	Connection	PMv	M1	PMv -> M1	-0.155448660753357	0.999719891803719	NaN	NaN
+08	Connection	M1	PMd	M1 -> PMd	-0.189623861750214	0.999999999999999	NaN	NaN
+08	Connection	M1	PMv	M1 -> PMv	-0.0880288993472351	0.880153758452449	NaN	NaN
+08	Effect	move	SPL	move -> SPL	-0.0866008374490128	0.585133798024487	NaN	NaN
+08	Effect	move	aIPS	move -> aIPS	1.56926367901555	0.999999999996642	NaN	NaN
+08	Effect	move	PMd	move -> PMd	2.44509185613619	0.999999999999999	NaN	NaN
+08	Effect	move	PMv	move -> PMv	-0.591436011587461	0.999999999978534	NaN	NaN
+08	Effect	visible	SPL	visible -> SPL	0.274914681160217	0.999999644095406	NaN	NaN
+08	Effect	visible	aIPS	visible -> aIPS	0.633079650381271	0.999999944263899	NaN	NaN
+08	Effect	visible	PMd	visible -> PMd	0.439511045976013	0.999999999999991	NaN	NaN
+08	Effect	visible	PMv	visible -> PMv	0.616360375939281	0.999999999985562	NaN	NaN
+08	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-3.00015070976183	1	NaN	NaN
+08	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	0.577145836083495	1	NaN	NaN
+08	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	0.357661547692938	0.99997602749816	NaN	NaN
+08	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	-0.0241321021820144	0.981898620242888	NaN	NaN
+08	Modulation	move	PMd -> M1	move -> (PMd -> M1)	2.64241442481743	1	NaN	NaN
+08	Modulation	move	PMv -> M1	move -> (PMv -> M1)	-1.9837253577718	0.999999503514249	NaN	NaN
+08	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	0.188390102329666	0.997224315687966	NaN	NaN
+08	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-0.508327324350735	0.999573223428328	NaN	NaN
+08	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-2.25305183262622	1	NaN	NaN
+08	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-0.991404113196831	1	NaN	NaN
+08	Modulation	move	M1 -> M1	move -> (M1 -> M1)	1.65990544667434	0.999831893481472	NaN	NaN
+08	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-0.497013779734913	0.76748101554249	NaN	NaN
+08	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	0.0822965653391186	0.998172377881218	NaN	NaN
+08	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	0.198992690259518	0.882259712378325	NaN	NaN
+08	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	0.803284641483992	0.999999992378376	NaN	NaN
+08	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	0.287835702906157	0.846482485047987	NaN	NaN
+08	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	0.0372260606774148	0.978643104284198	NaN	NaN
+08	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	-0.351451420195943	0.983095154742199	NaN	NaN
+08	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-0.551491844777316	0.9175106045705	NaN	NaN
+08	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-1.90665925519826	0.999637102514154	NaN	NaN
+08	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-0.303748817007417	0.748911224768871	NaN	NaN
+08	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	0.476801647343054	0.813353596682188	NaN	NaN
+08	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	0.248536252817027	0.992310757651341	NaN	NaN
+08	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	-0.351853451254876	0.577938907118151	NaN	NaN
+08	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-0.395270216122744	0.740999048380111	NaN	NaN
+08	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-1.00831616896444	0.999978466484963	NaN	NaN
+08	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	0.290633639477381	0.718627803520326	NaN	NaN
+08	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	-0.142888640884774	0.994578540491774	NaN	NaN
+08	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	0.248562824105593	0.693413023509158	NaN	NaN
+08	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	0.893184362747288	0.676570732314343	NaN	NaN
+08	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	1.74227856421039	0.547501973872511	NaN	NaN
+08	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	0.835894442727857	0.999762735305565	NaN	NaN
+08	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	0.441535779376449	0.707972705359716	NaN	NaN
+09	SelfConnection	SPL	SPL	SPL -> SPL	0.407169354657518	0.990867553413305	NaN	NaN
+09	SelfConnection	aIPS	aIPS	aIPS -> aIPS	1.12382977441933	0.999999999999913	NaN	NaN
+09	SelfConnection	PMv	PMv	PMv -> PMv	0.495533840708201	0.791204413698925	NaN	NaN
+09	SelfConnection	PMd	PMd	PMd -> PMd	0.539430277070151	0.982770096460901	NaN	NaN
+09	SelfConnection	M1	M1	M1 -> M1	-0.478678009969836	0.999999999832427	NaN	NaN
+09	Connection	SPL	aIPS	SPL -> aIPS	0.500389761049127	0.999993969727815	NaN	NaN
+09	Connection	SPL	PMd	SPL -> PMd	0.100497799101054	0.863965989525893	NaN	NaN
+09	Connection	aIPS	SPL	aIPS -> SPL	-0.430658565382579	0.999997726017601	NaN	NaN
+09	Connection	aIPS	PMv	aIPS -> PMv	-0.448101792632391	0.999971292173878	NaN	NaN
+09	Connection	PMd	SPL	PMd -> SPL	1.02502894897812	1	NaN	NaN
+09	Connection	PMd	PMv	PMd -> PMv	1.1355660955445	1	NaN	NaN
+09	Connection	PMd	M1	PMd -> M1	0.384447428683098	0.999993872113056	NaN	NaN
+09	Connection	PMv	aIPS	PMv -> aIPS	0.608519422989257	0.999999999999994	NaN	NaN
+09	Connection	PMv	PMd	PMv -> PMd	-0.361013892184895	0.999999864318723	NaN	NaN
+09	Connection	PMv	M1	PMv -> M1	-0.484901476251588	0.999999825284676	NaN	NaN
+09	Connection	M1	PMd	M1 -> PMd	0.262775105430146	0.999999999786337	NaN	NaN
+09	Connection	M1	PMv	M1 -> PMv	-0.386098072401888	1	NaN	NaN
+09	Effect	move	SPL	move -> SPL	-0.195269037447713	0.999746015727644	NaN	NaN
+09	Effect	move	aIPS	move -> aIPS	-0.894721221198331	0.999967953199422	NaN	NaN
+09	Effect	move	PMd	move -> PMd	3.76840219816969	1	NaN	NaN
+09	Effect	move	PMv	move -> PMv	0.119720450089808	0.627187903015218	NaN	NaN
+09	Effect	visible	SPL	visible -> SPL	0.96329696485373	0.999999999999957	NaN	NaN
+09	Effect	visible	aIPS	visible -> aIPS	0.768584947033896	0.999999437233601	NaN	NaN
+09	Effect	visible	PMd	visible -> PMd	2.01787254740443	1	NaN	NaN
+09	Effect	visible	PMv	visible -> PMv	0.824402157188116	0.999996261977633	NaN	NaN
+09	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-6.04995353799213	1	NaN	NaN
+09	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	-1.36292587363523	0.999999998952457	NaN	NaN
+09	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	-0.0351886774311481	0.99459297266569	NaN	NaN
+09	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	0.363730328593682	0.999838760222869	NaN	NaN
+09	Modulation	move	PMd -> M1	move -> (PMd -> M1)	3.1163323001803	1	NaN	NaN
+09	Modulation	move	PMv -> M1	move -> (PMv -> M1)	-0.933817168310604	0.997031707174377	NaN	NaN
+09	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	-0.0501373771798768	0.997090211674244	NaN	NaN
+09	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-0.911883196450729	0.856851753968288	NaN	NaN
+09	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-2.7642734570955	0.999871381376545	NaN	NaN
+09	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-1.19049944783004	0.999999999411288	NaN	NaN
+09	Modulation	move	M1 -> M1	move -> (M1 -> M1)	1.90018258011721	0.999999264053246	NaN	NaN
+09	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-3.94058975416986	1	NaN	NaN
+09	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	-0.981193034597083	0.999939921004376	NaN	NaN
+09	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	-0.164884088151861	0.572516500587568	NaN	NaN
+09	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	0.0153537240780783	0.998863948613773	NaN	NaN
+09	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	0.0581886737404954	0.617476527052177	NaN	NaN
+09	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	-0.0331688553387994	0.660407470984139	NaN	NaN
+09	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	0.21118266549526	0.999976605213276	NaN	NaN
+09	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-0.475779541812358	0.991508647645714	NaN	NaN
+09	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-3.09058150562606	1	NaN	NaN
+09	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-0.902515989689407	0.909696267006102	NaN	NaN
+09	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-0.789953351939249	0.999999999967687	NaN	NaN
+09	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	2.14462972721458	0.999849859930768	NaN	NaN
+09	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	1.05255922143166	0.994091984051229	NaN	NaN
+09	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-0.0228277474713605	0.992091499642871	NaN	NaN
+09	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	0.0519390614863194	0.956714043738374	NaN	NaN
+09	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	-0.305844731958954	0.980114053020727	NaN	NaN
+09	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	-0.521400158901635	0.992528420159893	NaN	NaN
+09	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	0.325608585784188	0.927902527259221	NaN	NaN
+09	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	0.426649090242262	0.743197344987138	NaN	NaN
+09	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	3.29447485335791	0.999999999999941	NaN	NaN
+09	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.14246929406991	0.560380585954589	NaN	NaN
+09	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	-0.0722332418721452	0.930960054613484	NaN	NaN
+10	SelfConnection	SPL	SPL	SPL -> SPL	0.230269165779645	0.993562095211811	NaN	NaN
+10	SelfConnection	aIPS	aIPS	aIPS -> aIPS	1.08738922969597	0.999999917461742	NaN	NaN
+10	SelfConnection	PMv	PMv	PMv -> PMv	1.34016180087261	1	NaN	NaN
+10	SelfConnection	PMd	PMd	PMd -> PMd	0.353944315758081	0.896060075309531	NaN	NaN
+10	SelfConnection	M1	M1	M1 -> M1	0.43733664307117	0.999474369847754	NaN	NaN
+10	Connection	SPL	aIPS	SPL -> aIPS	0.090173480111353	0.84561447495599	NaN	NaN
+10	Connection	SPL	PMd	SPL -> PMd	0.258939374193812	0.70958671648385	NaN	NaN
+10	Connection	aIPS	SPL	aIPS -> SPL	-0.595856962187087	1	NaN	NaN
+10	Connection	aIPS	PMv	aIPS -> PMv	0.674957776462181	0.999910906559433	NaN	NaN
+10	Connection	PMd	SPL	PMd -> SPL	1.38193935175542	1	NaN	NaN
+10	Connection	PMd	PMv	PMd -> PMv	0.0685250990034502	0.731578075468644	NaN	NaN
+10	Connection	PMd	M1	PMd -> M1	0.5008907770275	0.999965329310278	NaN	NaN
+10	Connection	PMv	aIPS	PMv -> aIPS	2.55902063156474	1	NaN	NaN
+10	Connection	PMv	PMd	PMv -> PMd	0.281091589885355	0.871718155267333	NaN	NaN
+10	Connection	PMv	M1	PMv -> M1	0.991173642420496	0.999999999784458	NaN	NaN
+10	Connection	M1	PMd	M1 -> PMd	-0.440086440269532	0.999999999999746	NaN	NaN
+10	Connection	M1	PMv	M1 -> PMv	-0.503084227938202	1	NaN	NaN
+10	Effect	move	SPL	move -> SPL	0.692186664088118	0.986371953832335	NaN	NaN
+10	Effect	move	aIPS	move -> aIPS	0.151611478054895	0.999974463714772	NaN	NaN
+10	Effect	move	PMd	move -> PMd	3.78717845099454	1	NaN	NaN
+10	Effect	move	PMv	move -> PMv	1.29719729387309	1	NaN	NaN
+10	Effect	visible	SPL	visible -> SPL	-0.0856366222393265	0.712282722322943	NaN	NaN
+10	Effect	visible	aIPS	visible -> aIPS	0.439072095664903	0.996634847456858	NaN	NaN
+10	Effect	visible	PMd	visible -> PMd	2.38271817948203	0.999999999301262	NaN	NaN
+10	Effect	visible	PMv	visible -> PMv	0.231405526053923	0.957382387228194	NaN	NaN
+10	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-3.69484251470352	1	NaN	NaN
+10	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	-1.98929645338392	1	NaN	NaN
+10	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	0.11093446837242	0.997758676255292	NaN	NaN
+10	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	-0.817181934786636	0.985005755233106	NaN	NaN
+10	Modulation	move	PMd -> M1	move -> (PMd -> M1)	2.38129686194481	0.999999987812329	NaN	NaN
+10	Modulation	move	PMv -> M1	move -> (PMv -> M1)	-2.74020619371171	0.999999050712199	NaN	NaN
+10	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	0.105845878980817	0.999453213036617	NaN	NaN
+10	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-1.28616628120249	0.991765816985442	NaN	NaN
+10	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-3.1721020767184	1	NaN	NaN
+10	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-1.49455870911211	1	NaN	NaN
+10	Modulation	move	M1 -> M1	move -> (M1 -> M1)	0.531525892378205	0.999995016540972	NaN	NaN
+10	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-3.04998073928751	0.999999999956413	NaN	NaN
+10	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	-1.35064771610254	0.999992063360511	NaN	NaN
+10	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	0.998234204870797	0.999974246517106	NaN	NaN
+10	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	0.632009325122239	0.979123723886224	NaN	NaN
+10	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	-0.493433716267885	0.999224497784349	NaN	NaN
+10	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	0.0228623602645071	0.641010513130985	NaN	NaN
+10	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	-0.184019529599365	0.820533843306624	NaN	NaN
+10	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-0.400432953418119	0.868523028810856	NaN	NaN
+10	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-2.56902638729024	0.999996304518375	NaN	NaN
+10	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-1.24063833533837	0.999868174315668	NaN	NaN
+10	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-0.616798222534619	0.530035179806994	NaN	NaN
+10	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	2.57015315210577	1	NaN	NaN
+10	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	1.46565924950263	0.999999999999996	NaN	NaN
+10	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-0.833457945775003	0.999975079990544	NaN	NaN
+10	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-0.0573823820104172	0.926903582456845	NaN	NaN
+10	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	-0.0129953908300932	0.91407520256149	NaN	NaN
+10	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	0.173878161012671	0.795104052145506	NaN	NaN
+10	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	0.333120002867443	0.514949818104719	NaN	NaN
+10	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	0.905857971379694	0.903495310225924	NaN	NaN
+10	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	2.68226421885796	0.999999999999988	NaN	NaN
+10	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.13254742221263	0.999994889515748	NaN	NaN
+10	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	0.438684701419757	0.584530549559608	NaN	NaN
+11	SelfConnection	SPL	SPL	SPL -> SPL	0.313609156186117	0.959817853588356	NaN	NaN
+11	SelfConnection	aIPS	aIPS	aIPS -> aIPS	0.295685391756256	0.815099469605276	NaN	NaN
+11	SelfConnection	PMv	PMv	PMv -> PMv	0.0600463869991744	0.998147127034431	NaN	NaN
+11	SelfConnection	PMd	PMd	PMd -> PMd	-0.13657737316439	0.768352653725773	NaN	NaN
+11	SelfConnection	M1	M1	M1 -> M1	-0.0958086027772471	0.956992498193115	NaN	NaN
+11	Connection	SPL	aIPS	SPL -> aIPS	-0.217247888290237	0.976756571881425	NaN	NaN
+11	Connection	SPL	PMd	SPL -> PMd	-0.202798114401064	0.999970083177303	NaN	NaN
+11	Connection	aIPS	SPL	aIPS -> SPL	-0.563746295019955	0.999937609044324	NaN	NaN
+11	Connection	aIPS	PMv	aIPS -> PMv	0.121663243902028	0.589460959696564	NaN	NaN
+11	Connection	PMd	SPL	PMd -> SPL	0.929472577433834	1	NaN	NaN
+11	Connection	PMd	PMv	PMd -> PMv	0.279428045694624	0.99999106681182	NaN	NaN
+11	Connection	PMd	M1	PMd -> M1	-0.185468080337601	0.813336029083023	NaN	NaN
+11	Connection	PMv	aIPS	PMv -> aIPS	0.834457720483129	1	NaN	NaN
+11	Connection	PMv	PMd	PMv -> PMd	0.624439378317686	1	NaN	NaN
+11	Connection	PMv	M1	PMv -> M1	1.06346220174341	1	NaN	NaN
+11	Connection	M1	PMd	M1 -> PMd	-0.896827426838121	1	NaN	NaN
+11	Connection	M1	PMv	M1 -> PMv	-0.588018610766492	1	NaN	NaN
+11	Effect	move	SPL	move -> SPL	0.0744781769260333	0.570807330436865	NaN	NaN
+11	Effect	move	aIPS	move -> aIPS	0.15229946413299	0.999855446055737	NaN	NaN
+11	Effect	move	PMd	move -> PMd	1.35405812229586	1	NaN	NaN
+11	Effect	move	PMv	move -> PMv	2.26374115371927	1	NaN	NaN
+11	Effect	visible	SPL	visible -> SPL	0.220122576357514	0.733293290300713	NaN	NaN
+11	Effect	visible	aIPS	visible -> aIPS	-0.195426198403724	0.875753400709525	NaN	NaN
+11	Effect	visible	PMd	visible -> PMd	1.48214896816941	1	NaN	NaN
+11	Effect	visible	PMv	visible -> PMv	0.926521919441004	0.999999999671715	NaN	NaN
+11	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-1.76653893892789	1	NaN	NaN
+11	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	-2.99487124943821	1	NaN	NaN
+11	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	0.0668930599038781	0.85454361309005	NaN	NaN
+11	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	-0.334079415281648	0.999506873906484	NaN	NaN
+11	Modulation	move	PMd -> M1	move -> (PMd -> M1)	-2.69949202748622	1	NaN	NaN
+11	Modulation	move	PMv -> M1	move -> (PMv -> M1)	3.18106834591983	0.999999999999998	NaN	NaN
+11	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	0.140886696493087	0.895319455541916	NaN	NaN
+11	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-0.955617309054444	0.506654360613253	NaN	NaN
+11	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-2.30369438954539	0.999999967797379	NaN	NaN
+11	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-0.971844534118716	0.999983188794848	NaN	NaN
+11	Modulation	move	M1 -> M1	move -> (M1 -> M1)	-0.030845885409718	0.987666898224772	NaN	NaN
+11	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-2.71626133052902	1	NaN	NaN
+11	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	-2.09502416985153	0.999999999999996	NaN	NaN
+11	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	-0.279282612759738	0.998995297473728	NaN	NaN
+11	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	0.456602019616045	0.998256986754348	NaN	NaN
+11	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	0.0494012190507944	0.907554022403364	NaN	NaN
+11	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	-0.627167981885023	0.999848421841523	NaN	NaN
+11	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	-0.533878030228361	0.99987512205118	NaN	NaN
+11	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-0.718872513291447	0.802777911233937	NaN	NaN
+11	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-1.39186345088875	0.810049675946066	NaN	NaN
+11	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-0.884265282011179	0.606415202258861	NaN	NaN
+11	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-0.463452029026556	0.782291050489773	NaN	NaN
+11	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	2.74160555750424	1	NaN	NaN
+11	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	2.08648969211993	1	NaN	NaN
+11	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-0.212972273596094	0.874603390149186	NaN	NaN
+11	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-0.456004608372661	0.999869883865499	NaN	NaN
+11	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	-0.324336629144433	0.976522316714144	NaN	NaN
+11	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	0.909832271008938	0.99954494564774	NaN	NaN
+11	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	-0.499376761649209	0.858309392123576	NaN	NaN
+11	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	0.124312784354373	0.975884865297673	NaN	NaN
+11	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	3.44002382420916	0.999999999276274	NaN	NaN
+11	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.82094199012116	0.999999998788012	NaN	NaN
+11	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	-0.0800702466355774	0.998054495777881	NaN	NaN
+12	SelfConnection	SPL	SPL	SPL -> SPL	0.226588613664772	0.999999889914118	NaN	NaN
+12	SelfConnection	aIPS	aIPS	aIPS -> aIPS	-0.149055244255769	0.999998883207418	NaN	NaN
+12	SelfConnection	PMv	PMv	PMv -> PMv	0.465726549617044	0.852287144970116	NaN	NaN
+12	SelfConnection	PMd	PMd	PMd -> PMd	-0.158785881979873	0.995169262989761	NaN	NaN
+12	SelfConnection	M1	M1	M1 -> M1	0.0510481937991471	0.819690713337626	NaN	NaN
+12	Connection	SPL	aIPS	SPL -> aIPS	-0.910827409616666	1	NaN	NaN
+12	Connection	SPL	PMd	SPL -> PMd	-0.238178308232435	0.999669746669336	NaN	NaN
+12	Connection	aIPS	SPL	aIPS -> SPL	-0.262545118689561	1	NaN	NaN
+12	Connection	aIPS	PMv	aIPS -> PMv	0.766314270760285	1	NaN	NaN
+12	Connection	PMd	SPL	PMd -> SPL	0.965105633195169	1	NaN	NaN
+12	Connection	PMd	PMv	PMd -> PMv	0.587922810325673	0.999999995903448	NaN	NaN
+12	Connection	PMd	M1	PMd -> M1	1.75756821413031	1	NaN	NaN
+12	Connection	PMv	aIPS	PMv -> aIPS	1.02600431537487	1	NaN	NaN
+12	Connection	PMv	PMd	PMv -> PMd	0.805579016425147	1	NaN	NaN
+12	Connection	PMv	M1	PMv -> M1	-0.901012749592682	1	NaN	NaN
+12	Connection	M1	PMd	M1 -> PMd	-0.956731966381179	1	NaN	NaN
+12	Connection	M1	PMv	M1 -> PMv	-1.2131337175104	1	NaN	NaN
+12	Effect	move	SPL	move -> SPL	-0.842724111568634	1	NaN	NaN
+12	Effect	move	aIPS	move -> aIPS	0.11226224249071	0.723944115118775	NaN	NaN
+12	Effect	move	PMd	move -> PMd	2.29838713108232	1	NaN	NaN
+12	Effect	move	PMv	move -> PMv	1.33090218071749	1	NaN	NaN
+12	Effect	visible	SPL	visible -> SPL	0.0510060585378329	0.99999874623829	NaN	NaN
+12	Effect	visible	aIPS	visible -> aIPS	0.0657782093322291	0.968667443622254	NaN	NaN
+12	Effect	visible	PMd	visible -> PMd	0.132072091215427	0.999999999926324	NaN	NaN
+12	Effect	visible	PMv	visible -> PMv	0.0875578791618893	0.99999916765749	NaN	NaN
+12	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-1.69969166524901	1	NaN	NaN
+12	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	-2.45764628039586	1	NaN	NaN
+12	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	0.189366938674278	0.999999902743299	NaN	NaN
+12	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	-0.169631947548071	0.949742313335737	NaN	NaN
+12	Modulation	move	PMd -> M1	move -> (PMd -> M1)	1.60081520135406	0.999999997692366	NaN	NaN
+12	Modulation	move	PMv -> M1	move -> (PMv -> M1)	-0.744510506661101	0.999713687731541	NaN	NaN
+12	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	-0.799353187189184	0.99999999999999	NaN	NaN
+12	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-0.940274386373108	0.996202083931302	NaN	NaN
+12	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-0.124746790577913	0.977764613222382	NaN	NaN
+12	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-1.76928357216592	1	NaN	NaN
+12	Modulation	move	M1 -> M1	move -> (M1 -> M1)	2.31513714778439	1	NaN	NaN
+12	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-1.37163938732148	0.999999999993409	NaN	NaN
+12	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	-1.67089539952169	1	NaN	NaN
+12	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	-0.11765779978472	0.999672960271829	NaN	NaN
+12	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	0.87230422531122	0.999999534987298	NaN	NaN
+12	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	-0.660330569802142	0.99999999999912	NaN	NaN
+12	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	0.139614454260999	0.980953477465651	NaN	NaN
+12	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	0.00569280902191482	0.663007807187348	NaN	NaN
+12	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	0.469111362846026	0.999999734714366	NaN	NaN
+12	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-2.20890418524871	0.999999999979598	NaN	NaN
+12	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-1.33920495799378	1	NaN	NaN
+12	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-0.647583555610422	0.999999854987935	NaN	NaN
+12	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	0.423587793254718	0.812171927119491	NaN	NaN
+12	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	1.20719871748473	0.999999056104617	NaN	NaN
+12	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	0.187701896340726	0.989637075851117	NaN	NaN
+12	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-0.118995160916326	0.965288202003548	NaN	NaN
+12	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	-0.0237994121638685	0.554158212512858	NaN	NaN
+12	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	1.36519754681446	0.999999927108612	NaN	NaN
+12	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	0.650995247230949	0.999995091259475	NaN	NaN
+12	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	1.45033593922213	0.999925239396157	NaN	NaN
+12	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	1.00564065475668	0.85800899195354	NaN	NaN
+12	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.66410832053216	0.999873956565238	NaN	NaN
+12	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	1.97799649054056	0.999999999999635	NaN	NaN
+13	SelfConnection	SPL	SPL	SPL -> SPL	0.347283354725237	0.919493031427335	NaN	NaN
+13	SelfConnection	aIPS	aIPS	aIPS -> aIPS	0.583578833792589	0.996001291808354	NaN	NaN
+13	SelfConnection	PMv	PMv	PMv -> PMv	0.45009247343211	0.880288034982502	NaN	NaN
+13	SelfConnection	PMd	PMd	PMd -> PMd	-0.091509890576361	0.99696107939237	NaN	NaN
+13	SelfConnection	M1	M1	M1 -> M1	0.303138673571167	0.782376145136099	NaN	NaN
+13	Connection	SPL	aIPS	SPL -> aIPS	-0.849497156701636	1	NaN	NaN
+13	Connection	SPL	PMd	SPL -> PMd	-0.933061458090154	1	NaN	NaN
+13	Connection	aIPS	SPL	aIPS -> SPL	-0.760244789616577	1	NaN	NaN
+13	Connection	aIPS	PMv	aIPS -> PMv	-0.353516913484435	0.985579162693911	NaN	NaN
+13	Connection	PMd	SPL	PMd -> SPL	0.50114441622801	1	NaN	NaN
+13	Connection	PMd	PMv	PMd -> PMv	1.37988147482777	1	NaN	NaN
+13	Connection	PMd	M1	PMd -> M1	0.505268052792172	0.999999851877762	NaN	NaN
+13	Connection	PMv	aIPS	PMv -> aIPS	0.646913267467854	1	NaN	NaN
+13	Connection	PMv	PMd	PMv -> PMd	0.827711956407025	0.999999999999997	NaN	NaN
+13	Connection	PMv	M1	PMv -> M1	0.678705557238341	1	NaN	NaN
+13	Connection	M1	PMd	M1 -> PMd	-0.610082005428617	1	NaN	NaN
+13	Connection	M1	PMv	M1 -> PMv	-0.315435785199101	0.999999999999517	NaN	NaN
+13	Effect	move	SPL	move -> SPL	1.47245821873761	1	NaN	NaN
+13	Effect	move	aIPS	move -> aIPS	0.561535344226495	0.999491314795454	NaN	NaN
+13	Effect	move	PMd	move -> PMd	2.30809595686313	1	NaN	NaN
+13	Effect	move	PMv	move -> PMv	1.96285550860154	1	NaN	NaN
+13	Effect	visible	SPL	visible -> SPL	0.386537898754661	0.987513082804365	NaN	NaN
+13	Effect	visible	aIPS	visible -> aIPS	0.715500051156068	0.999999999999994	NaN	NaN
+13	Effect	visible	PMd	visible -> PMd	0.602746281475389	0.999999999999881	NaN	NaN
+13	Effect	visible	PMv	visible -> PMv	0.889769672137392	0.999999981747619	NaN	NaN
+13	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-2.63887958095965	1	NaN	NaN
+13	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	-3.00729182628257	1	NaN	NaN
+13	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	0.268172583599132	0.999422295113871	NaN	NaN
+13	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	0.00441641550380878	0.967777064704037	NaN	NaN
+13	Modulation	move	PMd -> M1	move -> (PMd -> M1)	-1.85177698021693	0.999998420251981	NaN	NaN
+13	Modulation	move	PMv -> M1	move -> (PMv -> M1)	3.40326062468692	0.999999999996898	NaN	NaN
+13	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	0.426344310144765	0.999999485796356	NaN	NaN
+13	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-1.22738512854203	0.999999999922444	NaN	NaN
+13	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-3.79917667523321	1	NaN	NaN
+13	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-0.274908731065315	0.688642789313604	NaN	NaN
+13	Modulation	move	M1 -> M1	move -> (M1 -> M1)	2.61873920152246	0.999999999999585	NaN	NaN
+13	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-1.38672180165314	0.999999999886192	NaN	NaN
+13	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	-2.0671309299643	0.999999999794527	NaN	NaN
+13	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	0.317109269015996	0.999624237779775	NaN	NaN
+13	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	0.341615660321519	0.866518205413967	NaN	NaN
+13	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	-0.438772689799406	0.727252674243569	NaN	NaN
+13	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	-1.01260455811621	0.999996599484457	NaN	NaN
+13	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	-0.46563020612838	0.999999985801874	NaN	NaN
+13	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-0.464665394172479	0.999876292214315	NaN	NaN
+13	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-1.80925748065748	0.521032242842535	NaN	NaN
+13	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-0.998311136744409	0.662365762202596	NaN	NaN
+13	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-0.16630947183459	0.978980922358684	NaN	NaN
+13	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	0.812408125347038	0.868419294925198	NaN	NaN
+13	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	0.786411091802144	0.99307316732669	NaN	NaN
+13	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-0.468541990021711	0.999775395409175	NaN	NaN
+13	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-0.838991469109019	0.996530772479554	NaN	NaN
+13	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	0.562775795576758	0.964151977312617	NaN	NaN
+13	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	1.24460292008699	0.996860642751697	NaN	NaN
+13	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	1.06474565352299	0.999999999201428	NaN	NaN
+13	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	0.540229699420242	0.933389982343377	NaN	NaN
+13	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	2.65845792235774	0.958242992164871	NaN	NaN
+13	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.09440225835206	0.963464745682839	NaN	NaN
+13	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	1.07056118692988	0.735540034144889	NaN	NaN
+14	SelfConnection	SPL	SPL	SPL -> SPL	0.18705342671706	0.852181748153383	NaN	NaN
+14	SelfConnection	aIPS	aIPS	aIPS -> aIPS	0.718076626432091	1	NaN	NaN
+14	SelfConnection	PMv	PMv	PMv -> PMv	0.665116423768115	0.997055623633945	NaN	NaN
+14	SelfConnection	PMd	PMd	PMd -> PMd	0.449643438105137	0.595284961452852	NaN	NaN
+14	SelfConnection	M1	M1	M1 -> M1	0.3524729026233	0.999999999779851	NaN	NaN
+14	Connection	SPL	aIPS	SPL -> aIPS	0.286102530665171	0.999999999998691	NaN	NaN
+14	Connection	SPL	PMd	SPL -> PMd	-0.959412515312552	0.999999999999841	NaN	NaN
+14	Connection	aIPS	SPL	aIPS -> SPL	-2.22271135049758	1	NaN	NaN
+14	Connection	aIPS	PMv	aIPS -> PMv	-0.918426739262071	0.990929206155778	NaN	NaN
+14	Connection	PMd	SPL	PMd -> SPL	1.24128320234686	1	NaN	NaN
+14	Connection	PMd	PMv	PMd -> PMv	1.10285843195192	1	NaN	NaN
+14	Connection	PMd	M1	PMd -> M1	-0.677444645939377	0.971543504228091	NaN	NaN
+14	Connection	PMv	aIPS	PMv -> aIPS	0.131189420572047	0.923170869056318	NaN	NaN
+14	Connection	PMv	PMd	PMv -> PMd	1.69542421072096	1	NaN	NaN
+14	Connection	PMv	M1	PMv -> M1	1.05881372865306	0.999998639311626	NaN	NaN
+14	Connection	M1	PMd	M1 -> PMd	0.139910851467118	0.999995309907496	NaN	NaN
+14	Connection	M1	PMv	M1 -> PMv	-0.188239578193387	0.999999999996707	NaN	NaN
+14	Effect	move	SPL	move -> SPL	0.754041949490261	0.99992771441012	NaN	NaN
+14	Effect	move	aIPS	move -> aIPS	-1.36955391916068	1	NaN	NaN
+14	Effect	move	PMd	move -> PMd	0.0973764971919984	0.922385874383037	NaN	NaN
+14	Effect	move	PMv	move -> PMv	2.92531037072908	0.999999999999996	NaN	NaN
+14	Effect	visible	SPL	visible -> SPL	-0.09261958993034	0.99999732190895	NaN	NaN
+14	Effect	visible	aIPS	visible -> aIPS	0.2471507119545	0.826800595746156	NaN	NaN
+14	Effect	visible	PMd	visible -> PMd	2.54421827330655	0.999999999995985	NaN	NaN
+14	Effect	visible	PMv	visible -> PMv	0.176952277535075	0.759255807533029	NaN	NaN
+14	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-0.181230429967977	0.997826633034345	NaN	NaN
+14	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	-3.26703424735855	1	NaN	NaN
+14	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	-0.592894132024515	0.999999867127851	NaN	NaN
+14	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	0.829190464052959	1	NaN	NaN
+14	Modulation	move	PMd -> M1	move -> (PMd -> M1)	2.51671688100256	0.9392486894855	NaN	NaN
+14	Modulation	move	PMv -> M1	move -> (PMv -> M1)	4.97818908963907	1	NaN	NaN
+14	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	-0.743073684059024	0.999983488327154	NaN	NaN
+14	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-1.66475214033714	1	NaN	NaN
+14	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-0.330016796827815	0.999765940493097	NaN	NaN
+14	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-1.041320361509	0.997382894048895	NaN	NaN
+14	Modulation	move	M1 -> M1	move -> (M1 -> M1)	1.45134168969921	0.994298027399696	NaN	NaN
+14	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-2.43612527876336	1	NaN	NaN
+14	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	-1.007988643005	0.794442600820764	NaN	NaN
+14	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	0.700048888981669	0.999999999986045	NaN	NaN
+14	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	-0.158423542511843	0.610158824379895	NaN	NaN
+14	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	-0.675138646335293	0.999991083231967	NaN	NaN
+14	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	0.0601392262698399	0.569409458250196	NaN	NaN
+14	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	-0.274941119252853	0.999022292525581	NaN	NaN
+14	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-0.243367635186265	0.874723232365489	NaN	NaN
+14	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-2.36531078482078	0.999910281702367	NaN	NaN
+14	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-1.08486803425019	0.805813958838458	NaN	NaN
+14	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-0.189365065547341	0.762584512310956	NaN	NaN
+14	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	0.870909552424685	0.995909452188937	NaN	NaN
+14	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	0.263926235992903	0.9030068413772	NaN	NaN
+14	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-0.814770134001437	0.682278686155845	NaN	NaN
+14	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-0.281632373922514	0.790118741476157	NaN	NaN
+14	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	0.138965475034558	0.918018645829725	NaN	NaN
+14	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	0.25465432463214	0.614149997660349	NaN	NaN
+14	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	-0.279929435105439	0.975648991918517	NaN	NaN
+14	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	0.730714953256346	0.841510733120584	NaN	NaN
+14	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	3.23744111525984	0.871848416364611	NaN	NaN
+14	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.08140335734063	0.628192830411838	NaN	NaN
+14	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	1.46064687285409	0.882962410315553	NaN	NaN
+15	SelfConnection	SPL	SPL	SPL -> SPL	0.286844984961823	0.482204520253264	NaN	NaN
+15	SelfConnection	aIPS	aIPS	aIPS -> aIPS	1.17228503940642	1	NaN	NaN
+15	SelfConnection	PMv	PMv	PMv -> PMv	-0.245486538024666	0.999999999999915	NaN	NaN
+15	SelfConnection	PMd	PMd	PMd -> PMd	-0.0899914945239521	0.99973206063234	NaN	NaN
+15	SelfConnection	M1	M1	M1 -> M1	0.923820858961577	1	NaN	NaN
+15	Connection	SPL	aIPS	SPL -> aIPS	1.17209566560409	1	NaN	NaN
+15	Connection	SPL	PMd	SPL -> PMd	1.35201063757982	1	NaN	NaN
+15	Connection	aIPS	SPL	aIPS -> SPL	-0.666330360654954	1	NaN	NaN
+15	Connection	aIPS	PMv	aIPS -> PMv	-0.191035693124603	0.999995375910205	NaN	NaN
+15	Connection	PMd	SPL	PMd -> SPL	1.07984885771591	1	NaN	NaN
+15	Connection	PMd	PMv	PMd -> PMv	0.580258743585159	1	NaN	NaN
+15	Connection	PMd	M1	PMd -> M1	0.203795339419031	0.943934733572433	NaN	NaN
+15	Connection	PMv	aIPS	PMv -> aIPS	0.407482954388241	0.99984755257058	NaN	NaN
+15	Connection	PMv	PMd	PMv -> PMd	-0.604857130200943	0.999999999999156	NaN	NaN
+15	Connection	PMv	M1	PMv -> M1	0.198667334771429	0.992905049954548	NaN	NaN
+15	Connection	M1	PMd	M1 -> PMd	-0.475172511813939	1	NaN	NaN
+15	Connection	M1	PMv	M1 -> PMv	-0.217096366801916	0.999957083309572	NaN	NaN
+15	Effect	move	SPL	move -> SPL	1.57859613979967	1	NaN	NaN
+15	Effect	move	aIPS	move -> aIPS	0.189874610054565	0.997811072718018	NaN	NaN
+15	Effect	move	PMd	move -> PMd	1.76202651513802	0.999999999999999	NaN	NaN
+15	Effect	move	PMv	move -> PMv	0.4179150541454	0.99998975162792	NaN	NaN
+15	Effect	visible	SPL	visible -> SPL	-0.0488259035468375	0.940606675305027	NaN	NaN
+15	Effect	visible	aIPS	visible -> aIPS	0.59124719916242	0.99998684588742	NaN	NaN
+15	Effect	visible	PMd	visible -> PMd	0.845440192505221	0.999999998691891	NaN	NaN
+15	Effect	visible	PMv	visible -> PMv	0.404112442256152	0.999945331599063	NaN	NaN
+15	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-4.01298626651417	1	NaN	NaN
+15	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	-0.483181498469843	0.999994640230859	NaN	NaN
+15	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	-1.21211082563724	0.999999999776913	NaN	NaN
+15	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	-1.98391825044011	0.999999999711462	NaN	NaN
+15	Modulation	move	PMd -> M1	move -> (PMd -> M1)	4.14170451952191	0.999999999999698	NaN	NaN
+15	Modulation	move	PMv -> M1	move -> (PMv -> M1)	0.679304250891473	0.974430119586037	NaN	NaN
+15	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	1.14061087307924	0.999997133289911	NaN	NaN
+15	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-1.36421125994704	0.999999814070377	NaN	NaN
+15	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-3.53922970091974	0.999996820238946	NaN	NaN
+15	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-0.921789542948306	0.983568646515081	NaN	NaN
+15	Modulation	move	M1 -> M1	move -> (M1 -> M1)	0.728130521099502	0.996470028166216	NaN	NaN
+15	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-3.53042660374681	1	NaN	NaN
+15	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	-0.976849273842202	0.999920595878449	NaN	NaN
+15	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	0.549038878587143	0.994979777515661	NaN	NaN
+15	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	0.133926749874393	0.740093892371734	NaN	NaN
+15	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	-0.565497029164428	0.837643485397135	NaN	NaN
+15	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	-0.591831444841347	0.967298862022293	NaN	NaN
+15	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	-0.777690009260392	0.999270042552718	NaN	NaN
+15	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	0.347406225180683	0.999859568431619	NaN	NaN
+15	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-2.77916093641364	0.994278646899249	NaN	NaN
+15	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-0.772768500086041	0.943464837470625	NaN	NaN
+15	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-0.395686471164927	0.672276969474175	NaN	NaN
+15	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	2.63235534494401	0.999999999603493	NaN	NaN
+15	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	0.709238759833343	0.999716432244893	NaN	NaN
+15	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	0.133912218104297	0.925637974266327	NaN	NaN
+15	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-0.0853153352066512	0.85482550062277	NaN	NaN
+15	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	0.136193242093618	0.691240696099866	NaN	NaN
+15	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	-0.515885204298494	0.769086097275318	NaN	NaN
+15	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	0.487087260584663	0.973192712072275	NaN	NaN
+15	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	0.199587769724047	0.987729914211062	NaN	NaN
+15	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	2.50824805354215	0.907962217036051	NaN	NaN
+15	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.48253502965232	0.644210875717505	NaN	NaN
+15	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	0.459641988972939	0.624254816470942	NaN	NaN
+16	SelfConnection	SPL	SPL	SPL -> SPL	0.270006641102428	0.993036406547219	NaN	NaN
+16	SelfConnection	aIPS	aIPS	aIPS -> aIPS	-0.166550737555655	0.999586043919942	NaN	NaN
+16	SelfConnection	PMv	PMv	PMv -> PMv	0.55968760236236	0.889784487604532	NaN	NaN
+16	SelfConnection	PMd	PMd	PMd -> PMd	-0.238094487678674	0.996318776655514	NaN	NaN
+16	SelfConnection	M1	M1	M1 -> M1	-0.263436843637814	0.982746578963125	NaN	NaN
+16	Connection	SPL	aIPS	SPL -> aIPS	0.696359849994616	0.999999999999987	NaN	NaN
+16	Connection	SPL	PMd	SPL -> PMd	-0.736061798972065	0.999993891870345	NaN	NaN
+16	Connection	aIPS	SPL	aIPS -> SPL	-0.246782852151368	0.999999999881112	NaN	NaN
+16	Connection	aIPS	PMv	aIPS -> PMv	-0.534506963691105	0.999999381803816	NaN	NaN
+16	Connection	PMd	SPL	PMd -> SPL	0.71356921007535	1	NaN	NaN
+16	Connection	PMd	PMv	PMd -> PMv	1.26806197863354	1	NaN	NaN
+16	Connection	PMd	M1	PMd -> M1	0.434483331275171	1	NaN	NaN
+16	Connection	PMv	aIPS	PMv -> aIPS	-1.07004639714889	0.999999989525838	NaN	NaN
+16	Connection	PMv	PMd	PMv -> PMd	-0.809780950629633	1	NaN	NaN
+16	Connection	PMv	M1	PMv -> M1	-0.0208881297015181	0.71555844378016	NaN	NaN
+16	Connection	M1	PMd	M1 -> PMd	0.995138978728927	1	NaN	NaN
+16	Connection	M1	PMv	M1 -> PMv	-0.48134438352724	1	NaN	NaN
+16	Effect	move	SPL	move -> SPL	-0.300012201649344	0.999390709034832	NaN	NaN
+16	Effect	move	aIPS	move -> aIPS	2.90730472229939	1	NaN	NaN
+16	Effect	move	PMd	move -> PMd	3.49034837588853	0.99999999999998	NaN	NaN
+16	Effect	move	PMv	move -> PMv	-1.41900752417616	0.999999999999999	NaN	NaN
+16	Effect	visible	SPL	visible -> SPL	0.118165386983155	0.955204150033905	NaN	NaN
+16	Effect	visible	aIPS	visible -> aIPS	1.2764896441921	0.999999999556876	NaN	NaN
+16	Effect	visible	PMd	visible -> PMd	1.95966191607142	0.999999999999925	NaN	NaN
+16	Effect	visible	PMv	visible -> PMv	-0.179966180518838	0.914514074279991	NaN	NaN
+16	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-4.29846843952237	1	NaN	NaN
+16	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	0.991250998934853	1	NaN	NaN
+16	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	0.910999232586521	0.999999999994052	NaN	NaN
+16	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	-2.27154300805573	1	NaN	NaN
+16	Modulation	move	PMd -> M1	move -> (PMd -> M1)	1.40456877174802	0.999999999966452	NaN	NaN
+16	Modulation	move	PMv -> M1	move -> (PMv -> M1)	-2.23802402046413	1	NaN	NaN
+16	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	1.29960749801758	0.911872543672396	NaN	NaN
+16	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-1.55385355344215	0.99997678569701	NaN	NaN
+16	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-3.68219794714513	0.99999932812217	NaN	NaN
+16	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-1.06482299690162	0.999066906761444	NaN	NaN
+16	Modulation	move	M1 -> M1	move -> (M1 -> M1)	-1.01756646901656	1	NaN	NaN
+16	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-2.17899902124009	0.999999999999998	NaN	NaN
+16	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	0.417607148422273	0.9999916424765	NaN	NaN
+16	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	0.155275185864238	0.894007339316786	NaN	NaN
+16	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	-0.505086363159387	0.999999999017404	NaN	NaN
+16	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	-0.472581158650985	1	NaN	NaN
+16	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	0.213765339805957	0.999999875219298	NaN	NaN
+16	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	0.0611606596756691	0.86863264514006	NaN	NaN
+16	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-1.76577465526485	0.999987324004297	NaN	NaN
+16	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-2.67934049543988	0.99998495952155	NaN	NaN
+16	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-1.118073980234	0.915006459990145	NaN	NaN
+16	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-1.23230431191361	1	NaN	NaN
+16	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	1.74972161359025	0.999999999999787	NaN	NaN
+16	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	-0.181738352505325	0.999999190602948	NaN	NaN
+16	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	0.118334412924255	0.622380556699736	NaN	NaN
+16	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	0.00794074519146115	0.998147297555446	NaN	NaN
+16	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	0.557807531427247	0.999999999858636	NaN	NaN
+16	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	0.203591261705321	0.98626306811828	NaN	NaN
+16	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	0.0944498895818156	0.659034590644778	NaN	NaN
+16	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	0.0751407218031087	0.617535812381333	NaN	NaN
+16	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	1.31595970395074	0.949574443488473	NaN	NaN
+16	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.45356519895977	0.70339251498977	NaN	NaN
+16	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	1.12023935373121	0.999999999999914	NaN	NaN
+17	SelfConnection	SPL	SPL	SPL -> SPL	0.347861919167386	0.906724866947138	NaN	NaN
+17	SelfConnection	aIPS	aIPS	aIPS -> aIPS	-0.0802798292439981	0.679733316532769	NaN	NaN
+17	SelfConnection	PMv	PMv	PMv -> PMv	0.825673534747458	0.98778437787053	NaN	NaN
+17	SelfConnection	PMd	PMd	PMd -> PMd	0.0199756169022988	0.578815623423868	NaN	NaN
+17	SelfConnection	M1	M1	M1 -> M1	-0.36706493965804	0.999856079889255	NaN	NaN
+17	Connection	SPL	aIPS	SPL -> aIPS	0.141190517757967	0.999193782809108	NaN	NaN
+17	Connection	SPL	PMd	SPL -> PMd	-0.187959070989352	0.914436660350386	NaN	NaN
+17	Connection	aIPS	SPL	aIPS -> SPL	-0.28380298776318	0.999924239668057	NaN	NaN
+17	Connection	aIPS	PMv	aIPS -> PMv	-0.736063494198954	0.999684126047211	NaN	NaN
+17	Connection	PMd	SPL	PMd -> SPL	0.861358700615306	1	NaN	NaN
+17	Connection	PMd	PMv	PMd -> PMv	0.413243763152163	0.812608820127515	NaN	NaN
+17	Connection	PMd	M1	PMd -> M1	-0.682361596508948	0.999999245085363	NaN	NaN
+17	Connection	PMv	aIPS	PMv -> aIPS	0.718523542991998	1	NaN	NaN
+17	Connection	PMv	PMd	PMv -> PMd	0.544884781867235	0.999999999999999	NaN	NaN
+17	Connection	PMv	M1	PMv -> M1	0.507007070002087	0.998757514596939	NaN	NaN
+17	Connection	M1	PMd	M1 -> PMd	-0.133422030496432	0.998767886669137	NaN	NaN
+17	Connection	M1	PMv	M1 -> PMv	-0.138159479126531	0.999999552451486	NaN	NaN
+17	Effect	move	SPL	move -> SPL	-0.408992378947109	0.999999877784765	NaN	NaN
+17	Effect	move	aIPS	move -> aIPS	-1.00126382961493	0.999999921056787	NaN	NaN
+17	Effect	move	PMd	move -> PMd	1.55983877898028	0.997221837176789	NaN	NaN
+17	Effect	move	PMv	move -> PMv	3.61617403970699	1	NaN	NaN
+17	Effect	visible	SPL	visible -> SPL	0.324184593485249	0.999473413550654	NaN	NaN
+17	Effect	visible	aIPS	visible -> aIPS	-0.159056376279033	0.893534356411623	NaN	NaN
+17	Effect	visible	PMd	visible -> PMd	1.15163979066509	0.999999866475955	NaN	NaN
+17	Effect	visible	PMv	visible -> PMv	0.58924519273467	1	NaN	NaN
+17	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-2.90410527332889	0.999999999999788	NaN	NaN
+17	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	-2.95388210988969	1	NaN	NaN
+17	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	0.459675088211814	0.999999655852935	NaN	NaN
+17	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	0.430657993382872	0.999999958456327	NaN	NaN
+17	Modulation	move	PMd -> M1	move -> (PMd -> M1)	-1.41617690497634	0.999999934064338	NaN	NaN
+17	Modulation	move	PMv -> M1	move -> (PMv -> M1)	4.3459280264268	1	NaN	NaN
+17	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	0.568244712001932	0.781740301746281	NaN	NaN
+17	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-0.966515480377104	0.999659200246516	NaN	NaN
+17	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-2.54334006863051	0.998829008066851	NaN	NaN
+17	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-0.858605384481178	0.999395871221171	NaN	NaN
+17	Modulation	move	M1 -> M1	move -> (M1 -> M1)	1.75932283823025	0.967891251794303	NaN	NaN
+17	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-2.3422248997732	0.99999985475091	NaN	NaN
+17	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	-2.70954309682839	1	NaN	NaN
+17	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	0.436888872393671	0.81965119952695	NaN	NaN
+17	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	-0.0382647350069554	0.713024310985598	NaN	NaN
+17	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	-0.529733831797442	0.999530454996613	NaN	NaN
+17	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	0.597609020533468	0.998970124201982	NaN	NaN
+17	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	0.231297336825216	0.965849301248501	NaN	NaN
+17	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-0.574734263188142	0.514354733384955	NaN	NaN
+17	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-1.95794102402823	0.68693064303727	NaN	NaN
+17	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-1.4740267642829	0.999999999999999	NaN	NaN
+17	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-0.41510652254944	0.712246802242409	NaN	NaN
+17	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	2.51045528751632	0.999999962748162	NaN	NaN
+17	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	2.57723090766361	1	NaN	NaN
+17	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-0.144094175387035	0.644031893134359	NaN	NaN
+17	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-0.0399359924047356	0.982184117874707	NaN	NaN
+17	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	0.0914744983509431	0.993221049795284	NaN	NaN
+17	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	-0.786026895351105	0.999846411151151	NaN	NaN
+17	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	0.164174253843065	0.752952179369997	NaN	NaN
+17	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	0.495541572765295	0.556080656824885	NaN	NaN
+17	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	2.5149858739807	0.989852477953014	NaN	NaN
+17	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.53113167037016	1	NaN	NaN
+17	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	1.00368706434889	0.910086571091689	NaN	NaN
+18	SelfConnection	SPL	SPL	SPL -> SPL	0.314190077820966	0.994049496383954	NaN	NaN
+18	SelfConnection	aIPS	aIPS	aIPS -> aIPS	0.867400782346549	0.999999999999999	NaN	NaN
+18	SelfConnection	PMv	PMv	PMv -> PMv	0.556391688546657	0.908241762932493	NaN	NaN
+18	SelfConnection	PMd	PMd	PMd -> PMd	0.365605515816869	0.82047985804487	NaN	NaN
+18	SelfConnection	M1	M1	M1 -> M1	-0.438052495041178	0.99998433127174	NaN	NaN
+18	Connection	SPL	aIPS	SPL -> aIPS	-0.563245731228927	1	NaN	NaN
+18	Connection	SPL	PMd	SPL -> PMd	-0.253996109605262	0.999551868238616	NaN	NaN
+18	Connection	aIPS	SPL	aIPS -> SPL	-1.08031026639697	1	NaN	NaN
+18	Connection	aIPS	PMv	aIPS -> PMv	-0.530178821359083	0.959081182822209	NaN	NaN
+18	Connection	PMd	SPL	PMd -> SPL	-0.0967585324137843	0.983987421182132	NaN	NaN
+18	Connection	PMd	PMv	PMd -> PMv	-0.00868274981618866	0.999898935778072	NaN	NaN
+18	Connection	PMd	M1	PMd -> M1	-0.767047684360356	0.999999999999997	NaN	NaN
+18	Connection	PMv	aIPS	PMv -> aIPS	-0.322740943914771	0.998447818084958	NaN	NaN
+18	Connection	PMv	PMd	PMv -> PMd	1.34326148126563	1	NaN	NaN
+18	Connection	PMv	M1	PMv -> M1	1.226768824173	0.999994232865519	NaN	NaN
+18	Connection	M1	PMd	M1 -> PMd	-0.151247483478694	0.965729758881611	NaN	NaN
+18	Connection	M1	PMv	M1 -> PMv	-0.145311560088671	1	NaN	NaN
+18	Effect	move	SPL	move -> SPL	0.858762827214415	1	NaN	NaN
+18	Effect	move	aIPS	move -> aIPS	0.229722056389973	0.99997398233336	NaN	NaN
+18	Effect	move	PMd	move -> PMd	-0.00758724049319337	0.925835478570878	NaN	NaN
+18	Effect	move	PMv	move -> PMv	2.27732075953897	1	NaN	NaN
+18	Effect	visible	SPL	visible -> SPL	0.705953005214845	1	NaN	NaN
+18	Effect	visible	aIPS	visible -> aIPS	0.549776889258186	0.999999733608134	NaN	NaN
+18	Effect	visible	PMd	visible -> PMd	0.692726400800382	0.99999999999616	NaN	NaN
+18	Effect	visible	PMv	visible -> PMv	1.22387960344439	0.999999999999941	NaN	NaN
+18	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	0.829414329286037	0.999981873942732	NaN	NaN
+18	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	-3.47021381523521	1	NaN	NaN
+18	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	0.10257656825194	0.999315005874691	NaN	NaN
+18	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	1.04404294038218	0.999999999999999	NaN	NaN
+18	Modulation	move	PMd -> M1	move -> (PMd -> M1)	-1.05668620095064	0.99993825920372	NaN	NaN
+18	Modulation	move	PMv -> M1	move -> (PMv -> M1)	3.70278400542042	1	NaN	NaN
+18	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	-1.72910132976323	1	NaN	NaN
+18	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-0.840383744958541	0.921236834338775	NaN	NaN
+18	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-0.45134413849429	0.999886154346127	NaN	NaN
+18	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-1.68253884921973	1	NaN	NaN
+18	Modulation	move	M1 -> M1	move -> (M1 -> M1)	2.47137367601731	0.999974543824038	NaN	NaN
+18	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-2.89033003342845	1	NaN	NaN
+18	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	-2.01062112602991	1	NaN	NaN
+18	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	0.797329577374711	0.999999991879828	NaN	NaN
+18	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	0.993745436019439	0.999999999997268	NaN	NaN
+18	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	-0.0605778765083966	0.595749680326296	NaN	NaN
+18	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	-0.434248152513876	0.526020384896574	NaN	NaN
+18	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	-0.253325274432257	0.997549408453156	NaN	NaN
+18	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-0.689632949769787	0.744320638650849	NaN	NaN
+18	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-2.10108882930621	0.999908538912533	NaN	NaN
+18	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-1.17852209213468	0.999999683276122	NaN	NaN
+18	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-0.427521808555678	0.956328188407731	NaN	NaN
+18	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	2.42116883668709	0.999992372947461	NaN	NaN
+18	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	1.77851503018383	1	NaN	NaN
+18	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-0.657331744657475	0.999992209613296	NaN	NaN
+18	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-1.25313860785434	1	NaN	NaN
+18	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	-0.324833020094892	0.520867528175783	NaN	NaN
+18	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	-0.105502160774796	0.656723886880105	NaN	NaN
+18	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	0.966192593117819	0.999999995868505	NaN	NaN
+18	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	0.642422575005276	0.646699666663193	NaN	NaN
+18	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	3.14401886122951	0.998284310742474	NaN	NaN
+18	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.25895203428147	0.999999999664208	NaN	NaN
+18	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	1.36105237029375	0.997233796052704	NaN	NaN
+19	SelfConnection	SPL	SPL	SPL -> SPL	0.652623185687673	0.99999999999484	NaN	NaN
+19	SelfConnection	aIPS	aIPS	aIPS -> aIPS	0.0700185309704214	0.631081181096419	NaN	NaN
+19	SelfConnection	PMv	PMv	PMv -> PMv	0.809774612198042	0.633619239419831	NaN	NaN
+19	SelfConnection	PMd	PMd	PMd -> PMd	0.784745575188424	0.995084742527375	NaN	NaN
+19	SelfConnection	M1	M1	M1 -> M1	-0.44644908819157	0.999981988153241	NaN	NaN
+19	Connection	SPL	aIPS	SPL -> aIPS	-1.25202503960833	1	NaN	NaN
+19	Connection	SPL	PMd	SPL -> PMd	-1.05978682577435	0.999979126416802	NaN	NaN
+19	Connection	aIPS	SPL	aIPS -> SPL	-0.0904878857353134	0.977091215712427	NaN	NaN
+19	Connection	aIPS	PMv	aIPS -> PMv	-1.11682417801545	0.999999123508473	NaN	NaN
+19	Connection	PMd	SPL	PMd -> SPL	0.620870253160104	0.999993120096253	NaN	NaN
+19	Connection	PMd	PMv	PMd -> PMv	0.978568548290661	0.960231168405521	NaN	NaN
+19	Connection	PMd	M1	PMd -> M1	-0.431315641896715	0.474795385126421	NaN	NaN
+19	Connection	PMv	aIPS	PMv -> aIPS	0.948944627045485	0.999999995835014	NaN	NaN
+19	Connection	PMv	PMd	PMv -> PMd	1.61088545186137	1	NaN	NaN
+19	Connection	PMv	M1	PMv -> M1	0.823092625614451	0.999919743253847	NaN	NaN
+19	Connection	M1	PMd	M1 -> PMd	0.0112694763976246	0.942385245950215	NaN	NaN
+19	Connection	M1	PMv	M1 -> PMv	-0.0452664119725322	0.997453047389348	NaN	NaN
+19	Effect	move	SPL	move -> SPL	0.0831773986104012	0.999529181259312	NaN	NaN
+19	Effect	move	aIPS	move -> aIPS	-0.915019748667916	0.825926768732847	NaN	NaN
+19	Effect	move	PMd	move -> PMd	-0.790597059153851	0.999743063605753	NaN	NaN
+19	Effect	move	PMv	move -> PMv	4.06472324717093	1	NaN	NaN
+19	Effect	visible	SPL	visible -> SPL	0.0745327756281675	0.626323499658522	NaN	NaN
+19	Effect	visible	aIPS	visible -> aIPS	0.476126055387819	0.999886099341499	NaN	NaN
+19	Effect	visible	PMd	visible -> PMd	0.509372318601279	0.995762815010052	NaN	NaN
+19	Effect	visible	PMv	visible -> PMv	0.931043695383248	0.999999996266836	NaN	NaN
+19	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-0.44200472826111	0.983436662098196	NaN	NaN
+19	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	-3.07282701925385	1	NaN	NaN
+19	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	0.942272697057983	0.999999998871903	NaN	NaN
+19	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	0.661888612653379	0.999999999995806	NaN	NaN
+19	Modulation	move	PMd -> M1	move -> (PMd -> M1)	-0.500557304740965	0.584826453347425	NaN	NaN
+19	Modulation	move	PMv -> M1	move -> (PMv -> M1)	1.84708628436997	0.999999999999997	NaN	NaN
+19	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	1.37781895792167	0.999992149428828	NaN	NaN
+19	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-1.09359754526556	0.783175802368774	NaN	NaN
+19	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-0.714183243181824	0.999301326895617	NaN	NaN
+19	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-1.78853587447182	0.9999999999955	NaN	NaN
+19	Modulation	move	M1 -> M1	move -> (M1 -> M1)	1.69115224261775	0.998160022909429	NaN	NaN
+19	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-2.00790800276823	0.977704160560283	NaN	NaN
+19	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	-1.43472385200164	0.999999999562089	NaN	NaN
+19	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	0.500198475340286	0.886913277716462	NaN	NaN
+19	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	-0.11500133895298	0.566405137166836	NaN	NaN
+19	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	-0.374657653883118	0.865606071490539	NaN	NaN
+19	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	0.0463761339469745	0.530489226481685	NaN	NaN
+19	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	-0.0409517914202376	0.513656562049749	NaN	NaN
+19	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-0.398550024563324	0.756882313744359	NaN	NaN
+19	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-1.84782608876357	0.689469611076031	NaN	NaN
+19	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-1.26594310258736	0.995037908590488	NaN	NaN
+19	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-0.418831520194698	0.999711889742721	NaN	NaN
+19	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	2.22239289358826	0.947575597666747	NaN	NaN
+19	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	0.755982810637643	0.999996038811228	NaN	NaN
+19	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-0.384079752802678	0.731368025261424	NaN	NaN
+19	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-0.0686862823485184	0.915982609331868	NaN	NaN
+19	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	-0.268707451509103	0.935519232959563	NaN	NaN
+19	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	0.216505983152331	0.713709504773713	NaN	NaN
+19	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	0.135256135190102	0.987500312942456	NaN	NaN
+19	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	0.638642039400746	0.504435029489756	NaN	NaN
+19	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	2.53685983366274	0.524421871236907	NaN	NaN
+19	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.26111360536499	0.988487012463179	NaN	NaN
+19	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	0.611824663041568	0.525508769872005	NaN	NaN
+20	SelfConnection	SPL	SPL	SPL -> SPL	0.190253189212173	0.997376967620731	NaN	NaN
+20	SelfConnection	aIPS	aIPS	aIPS -> aIPS	-0.248840464654993	0.843312877331612	NaN	NaN
+20	SelfConnection	PMv	PMv	PMv -> PMv	0.00441319865798961	0.999990551116732	NaN	NaN
+20	SelfConnection	PMd	PMd	PMd -> PMd	0.17639605502638	0.740626695554341	NaN	NaN
+20	SelfConnection	M1	M1	M1 -> M1	0.0759908964953389	0.942933256149843	NaN	NaN
+20	Connection	SPL	aIPS	SPL -> aIPS	-0.432247194630012	0.999999995524352	NaN	NaN
+20	Connection	SPL	PMd	SPL -> PMd	0.257797071891105	0.999999999455401	NaN	NaN
+20	Connection	aIPS	SPL	aIPS -> SPL	-0.00404534897490655	0.940343216933594	NaN	NaN
+20	Connection	aIPS	PMv	aIPS -> PMv	-0.56694134833328	1	NaN	NaN
+20	Connection	PMd	SPL	PMd -> SPL	0.775000562259695	1	NaN	NaN
+20	Connection	PMd	PMv	PMd -> PMv	1.5314079865436	1	NaN	NaN
+20	Connection	PMd	M1	PMd -> M1	0.0568731193438557	0.809876999915299	NaN	NaN
+20	Connection	PMv	aIPS	PMv -> aIPS	1.02050948140404	1	NaN	NaN
+20	Connection	PMv	PMd	PMv -> PMd	0.465070276766661	0.999999999999996	NaN	NaN
+20	Connection	PMv	M1	PMv -> M1	0.450572642563973	0.9999999999741	NaN	NaN
+20	Connection	M1	PMd	M1 -> PMd	-0.320118140909332	1	NaN	NaN
+20	Connection	M1	PMv	M1 -> PMv	-0.339216015934949	0.999999999321434	NaN	NaN
+20	Effect	move	SPL	move -> SPL	0.458066368586628	0.963451955646035	NaN	NaN
+20	Effect	move	aIPS	move -> aIPS	-0.306944038515891	0.919664636534938	NaN	NaN
+20	Effect	move	PMd	move -> PMd	4.06978769608082	1	NaN	NaN
+20	Effect	move	PMv	move -> PMv	0.477718860429686	0.999999248930553	NaN	NaN
+20	Effect	visible	SPL	visible -> SPL	-0.0230948638444439	0.893468685021315	NaN	NaN
+20	Effect	visible	aIPS	visible -> aIPS	0.259801077623128	0.850311635504916	NaN	NaN
+20	Effect	visible	PMd	visible -> PMd	1.98404498217752	0.999999999981775	NaN	NaN
+20	Effect	visible	PMv	visible -> PMv	0.256706473892299	0.999993030215593	NaN	NaN
+20	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-4.7422277321571	1	NaN	NaN
+20	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	-0.582507803104669	0.999999999880536	NaN	NaN
+20	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	0.804768917761364	0.999999999997572	NaN	NaN
+20	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	0.245565462784088	0.987624304780254	NaN	NaN
+20	Modulation	move	PMd -> M1	move -> (PMd -> M1)	4.42098635270462	1	NaN	NaN
+20	Modulation	move	PMv -> M1	move -> (PMv -> M1)	-1.73447779441985	0.999999999878387	NaN	NaN
+20	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	1.10163480960488	0.999999984600448	NaN	NaN
+20	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-0.209299391967239	0.69457383818893	NaN	NaN
+20	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-3.16613748672349	1	NaN	NaN
+20	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-0.402421693580469	0.991465788783245	NaN	NaN
+20	Modulation	move	M1 -> M1	move -> (M1 -> M1)	1.4414237519981	0.999948777542114	NaN	NaN
+20	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-3.6921654430374	1	NaN	NaN
+20	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	-0.799162436903173	0.999999444353176	NaN	NaN
+20	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	0.885656123184357	0.999999995886556	NaN	NaN
+20	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	-0.515160003344782	0.995824476382287	NaN	NaN
+20	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	-0.991270599343759	1	NaN	NaN
+20	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	0.395899544526695	0.999999997196677	NaN	NaN
+20	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	0.358581780308259	0.969419524482631	NaN	NaN
+20	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-1.08372204055787	0.9999999430495	NaN	NaN
+20	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-0.781053508225251	0.992858255439478	NaN	NaN
+20	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-0.230631681484696	0.999970486867594	NaN	NaN
+20	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-1.98826334029547	1	NaN	NaN
+20	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	2.82910077663406	1	NaN	NaN
+20	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	1.72857264577113	1	NaN	NaN
+20	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-1.80399824024647	1	NaN	NaN
+20	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	0.181020218424267	0.907024339613524	NaN	NaN
+20	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	-0.624867923278416	0.907999282589193	NaN	NaN
+20	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	-0.950766882771793	0.999999999907962	NaN	NaN
+20	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	-1.50677331974988	1	NaN	NaN
+20	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	1.02424286746759	0.999975511868274	NaN	NaN
+20	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	2.66543152718394	0.999999999999885	NaN	NaN
+20	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.36509191209033	0.999974285761593	NaN	NaN
+20	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	0.65289870537972	0.883666201130777	NaN	NaN
+21	SelfConnection	SPL	SPL	SPL -> SPL	0.403020790731188	0.953772234847016	NaN	NaN
+21	SelfConnection	aIPS	aIPS	aIPS -> aIPS	0.844085755145101	0.997625561423757	NaN	NaN
+21	SelfConnection	PMv	PMv	PMv -> PMv	0.290129583849491	0.937154051754413	NaN	NaN
+21	SelfConnection	PMd	PMd	PMd -> PMd	-0.120103064098159	0.836004318144149	NaN	NaN
+21	SelfConnection	M1	M1	M1 -> M1	-0.155078378828912	0.999986384609724	NaN	NaN
+21	Connection	SPL	aIPS	SPL -> aIPS	1.04644340205156	1	NaN	NaN
+21	Connection	SPL	PMd	SPL -> PMd	-0.108772860445259	0.996526753559757	NaN	NaN
+21	Connection	aIPS	SPL	aIPS -> SPL	-0.0697164455063082	0.946050811334069	NaN	NaN
+21	Connection	aIPS	PMv	aIPS -> PMv	-0.5515360548529	1	NaN	NaN
+21	Connection	PMd	SPL	PMd -> SPL	1.0516777587215	1	NaN	NaN
+21	Connection	PMd	PMv	PMd -> PMv	0.589206949092444	0.999999886733439	NaN	NaN
+21	Connection	PMd	M1	PMd -> M1	0.813172000782359	0.999999999998718	NaN	NaN
+21	Connection	PMv	aIPS	PMv -> aIPS	-1.24742765889152	0.999999802961583	NaN	NaN
+21	Connection	PMv	PMd	PMv -> PMd	-1.22179266696963	0.999999999999998	NaN	NaN
+21	Connection	PMv	M1	PMv -> M1	-0.261738401453364	0.858394611469486	NaN	NaN
+21	Connection	M1	PMd	M1 -> PMd	0.361193008906158	0.9999999468937	NaN	NaN
+21	Connection	M1	PMv	M1 -> PMv	0.115941504272123	0.999999992238742	NaN	NaN
+21	Effect	move	SPL	move -> SPL	0.0384644317133794	0.988981932089622	NaN	NaN
+21	Effect	move	aIPS	move -> aIPS	1.82910623670953	0.999999999984403	NaN	NaN
+21	Effect	move	PMd	move -> PMd	2.52319431269863	0.999999992105669	NaN	NaN
+21	Effect	move	PMv	move -> PMv	-0.204691242795062	0.689112730045996	NaN	NaN
+21	Effect	visible	SPL	visible -> SPL	-0.356628308306789	0.999737155082451	NaN	NaN
+21	Effect	visible	aIPS	visible -> aIPS	0.251127283681914	0.936260483269175	NaN	NaN
+21	Effect	visible	PMd	visible -> PMd	1.67258854393085	0.999999999403218	NaN	NaN
+21	Effect	visible	PMv	visible -> PMv	0.198414737118826	0.99919073854431	NaN	NaN
+21	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-4.05072992717784	0.999999999999849	NaN	NaN
+21	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	0.352212899277763	0.999992504527866	NaN	NaN
+21	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	0.15874388434912	0.999176676372865	NaN	NaN
+21	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	-1.72773937685632	0.999997973903043	NaN	NaN
+21	Modulation	move	PMd -> M1	move -> (PMd -> M1)	1.52472162820338	0.999999999885748	NaN	NaN
+21	Modulation	move	PMv -> M1	move -> (PMv -> M1)	-2.41753589490774	0.999999999998986	NaN	NaN
+21	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	0.944729917025826	0.886142721388615	NaN	NaN
+21	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-1.1427369022356	0.639224248215572	NaN	NaN
+21	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-2.38629148589398	0.999940044421148	NaN	NaN
+21	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-1.20073259181356	0.956919670596197	NaN	NaN
+21	Modulation	move	M1 -> M1	move -> (M1 -> M1)	0.479055730538769	0.785881501554129	NaN	NaN
+21	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-2.91506801007865	0.999999929763903	NaN	NaN
+21	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	0.0262297332673957	0.665689210389235	NaN	NaN
+21	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	0.377264406978972	0.999293835124763	NaN	NaN
+21	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	0.816240371027321	0.554150525753514	NaN	NaN
+21	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	-1.1023299757625	0.999999997158897	NaN	NaN
+21	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	0.529536907885585	0.995123950220807	NaN	NaN
+21	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	-0.361920909257423	0.999891132199701	NaN	NaN
+21	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-0.225609496022414	0.779376061262827	NaN	NaN
+21	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-2.37465673210413	0.914326523943312	NaN	NaN
+21	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-0.830920018563055	0.603985367453994	NaN	NaN
+21	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-0.929964007486457	0.999997358735672	NaN	NaN
+21	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	2.22263405819926	0.999999999999851	NaN	NaN
+21	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	-0.0194145656372007	0.947907539570303	NaN	NaN
+21	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-0.420777879051361	0.999933440672414	NaN	NaN
+21	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-0.847108347770866	0.919700228601722	NaN	NaN
+21	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	0.308946642552062	0.77417876396912	NaN	NaN
+21	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	0.0705146431201566	0.519784244104021	NaN	NaN
+21	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	-0.234306457338825	0.806580168647242	NaN	NaN
+21	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	0.477602658813981	0.989992691298873	NaN	NaN
+21	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	2.64261900838106	0.999996895185986	NaN	NaN
+21	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.01856865766306	0.794425538326534	NaN	NaN
+21	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	-0.640875105624362	0.971022899347821	NaN	NaN
+22	SelfConnection	SPL	SPL	SPL -> SPL	0.451379674247648	0.761852107964054	NaN	NaN
+22	SelfConnection	aIPS	aIPS	aIPS -> aIPS	0.8688732132326	0.999993429919944	NaN	NaN
+22	SelfConnection	PMv	PMv	PMv -> PMv	0.488940962808524	0.903042896321635	NaN	NaN
+22	SelfConnection	PMd	PMd	PMd -> PMd	0.290841847363843	0.65569147550495	NaN	NaN
+22	SelfConnection	M1	M1	M1 -> M1	0.0940608642407097	0.994119355662377	NaN	NaN
+22	Connection	SPL	aIPS	SPL -> aIPS	0.449333712168589	0.999999787735701	NaN	NaN
+22	Connection	SPL	PMd	SPL -> PMd	-0.223966386739872	0.999286482857574	NaN	NaN
+22	Connection	aIPS	SPL	aIPS -> SPL	-0.547076155873851	1	NaN	NaN
+22	Connection	aIPS	PMv	aIPS -> PMv	-0.650863874043503	0.999999999998511	NaN	NaN
+22	Connection	PMd	SPL	PMd -> SPL	0.803470035163927	1	NaN	NaN
+22	Connection	PMd	PMv	PMd -> PMv	0.65404699956358	0.999999424705779	NaN	NaN
+22	Connection	PMd	M1	PMd -> M1	0.857947899213407	0.999999999997569	NaN	NaN
+22	Connection	PMv	aIPS	PMv -> aIPS	-0.568848320834409	0.999999847403022	NaN	NaN
+22	Connection	PMv	PMd	PMv -> PMd	0.117886508968878	0.648195399815214	NaN	NaN
+22	Connection	PMv	M1	PMv -> M1	-0.681400379617821	0.999962539311896	NaN	NaN
+22	Connection	M1	PMd	M1 -> PMd	0.311700051401351	0.999999990605571	NaN	NaN
+22	Connection	M1	PMv	M1 -> PMv	-0.239930191055842	0.999912930165201	NaN	NaN
+22	Effect	move	SPL	move -> SPL	0.0993256977595682	0.699778468311064	NaN	NaN
+22	Effect	move	aIPS	move -> aIPS	0.660394012911627	0.999999999997366	NaN	NaN
+22	Effect	move	PMd	move -> PMd	1.85124093904401	0.999999999827642	NaN	NaN
+22	Effect	move	PMv	move -> PMv	0.148050128981467	0.999996422068092	NaN	NaN
+22	Effect	visible	SPL	visible -> SPL	0.500194732576697	0.999999997313517	NaN	NaN
+22	Effect	visible	aIPS	visible -> aIPS	0.270248933528759	0.999979201071197	NaN	NaN
+22	Effect	visible	PMd	visible -> PMd	0.572210133480361	0.99999989892958	NaN	NaN
+22	Effect	visible	PMv	visible -> PMv	0.0968441595722596	0.986854511627765	NaN	NaN
+22	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-3.81532874305558	1	NaN	NaN
+22	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	1.12189747561363	1	NaN	NaN
+22	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	0.995934412121444	0.999999856402425	NaN	NaN
+22	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	-1.52518290990698	0.999999999827931	NaN	NaN
+22	Modulation	move	PMd -> M1	move -> (PMd -> M1)	2.30031597006331	0.999999999995219	NaN	NaN
+22	Modulation	move	PMv -> M1	move -> (PMv -> M1)	-1.31689756035619	0.999999854935665	NaN	NaN
+22	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	0.414440066178097	0.889500535275607	NaN	NaN
+22	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-1.53332773496741	1	NaN	NaN
+22	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-2.7030895580701	0.999986541318207	NaN	NaN
+22	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-1.0660385449019	0.980492463329891	NaN	NaN
+22	Modulation	move	M1 -> M1	move -> (M1 -> M1)	0.352915215917389	0.596774154076624	NaN	NaN
+22	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-1.87610075860284	0.999765548208206	NaN	NaN
+22	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	0.550597328394153	0.999999637002253	NaN	NaN
+22	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	-0.000928614016987628	0.748951143824179	NaN	NaN
+22	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	0.0515415817668239	0.946474932964911	NaN	NaN
+22	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	0.186836223218557	0.845779034499455	NaN	NaN
+22	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	-0.188698213677717	0.941000466248519	NaN	NaN
+22	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	0.164554990961646	0.920131641161898	NaN	NaN
+22	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-0.868452376137862	0.999892254010303	NaN	NaN
+22	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-2.44898597454623	0.999999591461244	NaN	NaN
+22	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-1.1347955501301	0.89095101161929	NaN	NaN
+22	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-0.323289679339647	0.844640298801814	NaN	NaN
+22	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	1.25010412463299	0.953569642006567	NaN	NaN
+22	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	-0.462706956823846	0.999741444084499	NaN	NaN
+22	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-0.158290172680172	0.834795706599879	NaN	NaN
+22	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-0.597714413901526	0.800423289837197	NaN	NaN
+22	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	0.266719964301857	0.721140250201256	NaN	NaN
+22	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	-0.21364229439674	0.557220324937465	NaN	NaN
+22	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	0.105461948599535	0.897886331252804	NaN	NaN
+22	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	0.875782731737722	0.995914127356929	NaN	NaN
+22	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	2.45556896972689	0.941157024470293	NaN	NaN
+22	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.4909699225918	0.999999092811208	NaN	NaN
+22	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	0.837115614292156	0.852635881656038	NaN	NaN
+23	SelfConnection	SPL	SPL	SPL -> SPL	0.317108952244197	0.872531980289597	NaN	NaN
+23	SelfConnection	aIPS	aIPS	aIPS -> aIPS	1.90832613903192	1	NaN	NaN
+23	SelfConnection	PMv	PMv	PMv -> PMv	0.866309292583861	0.97803613681084	NaN	NaN
+23	SelfConnection	PMd	PMd	PMd -> PMd	-0.987407207254293	0.998833182448185	NaN	NaN
+23	SelfConnection	M1	M1	M1 -> M1	0.434705711849859	0.891843081754305	NaN	NaN
+23	Connection	SPL	aIPS	SPL -> aIPS	-0.963134676678523	0.999119429746749	NaN	NaN
+23	Connection	SPL	PMd	SPL -> PMd	-2.04900006100225	1	NaN	NaN
+23	Connection	aIPS	SPL	aIPS -> SPL	-0.554123964121661	0.988979227769472	NaN	NaN
+23	Connection	aIPS	PMv	aIPS -> PMv	-1.84713401077838	0.99999999999944	NaN	NaN
+23	Connection	PMd	SPL	PMd -> SPL	0.664685167910916	0.999999999527527	NaN	NaN
+23	Connection	PMd	PMv	PMd -> PMv	0.71899130161054	0.9999999898469	NaN	NaN
+23	Connection	PMd	M1	PMd -> M1	2.28805579284269	1	NaN	NaN
+23	Connection	PMv	aIPS	PMv -> aIPS	0.358578526562028	0.609375548150521	NaN	NaN
+23	Connection	PMv	PMd	PMv -> PMd	-0.930800801525099	0.999999918422782	NaN	NaN
+23	Connection	PMv	M1	PMv -> M1	-1.90290246777945	0.999999987938683	NaN	NaN
+23	Connection	M1	PMd	M1 -> PMd	0.15683803458925	0.981193337816844	NaN	NaN
+23	Connection	M1	PMv	M1 -> PMv	-0.34501563380721	0.999999997850394	NaN	NaN
+23	Effect	move	SPL	move -> SPL	0.349389107141261	0.950101303140715	NaN	NaN
+23	Effect	move	aIPS	move -> aIPS	1.78092128269671	0.999793155895057	NaN	NaN
+23	Effect	move	PMd	move -> PMd	2.62949695775217	0.999999999885497	NaN	NaN
+23	Effect	move	PMv	move -> PMv	1.53787824853828	0.996360923763974	NaN	NaN
+23	Effect	visible	SPL	visible -> SPL	0.138240279752095	0.890449596899841	NaN	NaN
+23	Effect	visible	aIPS	visible -> aIPS	0.650464212870424	0.999744383136481	NaN	NaN
+23	Effect	visible	PMd	visible -> PMd	1.07940921522374	0.99999999476753	NaN	NaN
+23	Effect	visible	PMv	visible -> PMv	1.33091014960203	0.999994608162246	NaN	NaN
+23	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-2.25970745864705	0.999999986688175	NaN	NaN
+23	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	-0.435827971859505	0.708046003440688	NaN	NaN
+23	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	0.146562550917397	0.990166578979216	NaN	NaN
+23	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	-0.648820149154141	0.892176020256772	NaN	NaN
+23	Modulation	move	PMd -> M1	move -> (PMd -> M1)	0.443666962142911	0.999678425761807	NaN	NaN
+23	Modulation	move	PMv -> M1	move -> (PMv -> M1)	2.12228738525007	0.540685517698611	NaN	NaN
+23	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	0.494247155812982	0.973936607368669	NaN	NaN
+23	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-1.18632593630167	0.719511331175928	NaN	NaN
+23	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-1.34049747699732	0.888213916835723	NaN	NaN
+23	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-0.923930516594133	0.597355610413912	NaN	NaN
+23	Modulation	move	M1 -> M1	move -> (M1 -> M1)	1.12660739735021	0.997715011937158	NaN	NaN
+23	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-1.8848295624909	0.934420946098113	NaN	NaN
+23	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	-0.989023743397039	0.999340408922012	NaN	NaN
+23	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	0.463859662052467	0.686551789500834	NaN	NaN
+23	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	-0.0463170625981082	0.611563054759988	NaN	NaN
+23	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	0.724244714712504	0.880009162413164	NaN	NaN
+23	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	-0.54391752349433	0.967874197432293	NaN	NaN
+23	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	-0.0138284820555425	0.572578934239574	NaN	NaN
+23	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-1.38594072153935	0.638304332155796	NaN	NaN
+23	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-2.51305791924325	0.510204720178883	NaN	NaN
+23	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-1.01439202014593	0.560529143300183	NaN	NaN
+23	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	-0.0834168490917557	0.6368929877943	NaN	NaN
+23	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	0.230073153829319	0.733775349275131	NaN	NaN
+23	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	0.259579581618323	0.761118436970581	NaN	NaN
+23	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-0.452419500523577	0.732264344577705	NaN	NaN
+23	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-0.342907209003148	0.696786686743467	NaN	NaN
+23	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	0.548083668415777	0.777984254927388	NaN	NaN
+23	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	-0.537607369366479	0.525273065532613	NaN	NaN
+23	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	0.299963235237456	0.672939960390686	NaN	NaN
+23	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	0.739807193186796	0.936082550133451	NaN	NaN
+23	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	2.00855374143059	0.592147129901932	NaN	NaN
+23	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.61414077616854	0.575830216229664	NaN	NaN
+23	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	0.945936158681173	0.826221307625792	NaN	NaN
+24	SelfConnection	SPL	SPL	SPL -> SPL	0.343474759778107	0.966862348748915	NaN	NaN
+24	SelfConnection	aIPS	aIPS	aIPS -> aIPS	1.46568821289048	0.99999999999968	NaN	NaN
+24	SelfConnection	PMv	PMv	PMv -> PMv	0.228039521693188	0.996140373964759	NaN	NaN
+24	SelfConnection	PMd	PMd	PMd -> PMd	0.792443801825786	0.999999995718464	NaN	NaN
+24	SelfConnection	M1	M1	M1 -> M1	-0.422964482276655	0.99999999176109	NaN	NaN
+24	Connection	SPL	aIPS	SPL -> aIPS	1.12591809960059	1	NaN	NaN
+24	Connection	SPL	PMd	SPL -> PMd	-0.738800929455426	0.999999853298702	NaN	NaN
+24	Connection	aIPS	SPL	aIPS -> SPL	-0.270106907871849	0.99999998112572	NaN	NaN
+24	Connection	aIPS	PMv	aIPS -> PMv	-0.794806219999657	0.999999999958655	NaN	NaN
+24	Connection	PMd	SPL	PMd -> SPL	1.02045436515459	1	NaN	NaN
+24	Connection	PMd	PMv	PMd -> PMv	1.23136097491656	1	NaN	NaN
+24	Connection	PMd	M1	PMd -> M1	0.792893619533552	0.999997358287756	NaN	NaN
+24	Connection	PMv	aIPS	PMv -> aIPS	-0.0599264264551907	0.977533263823485	NaN	NaN
+24	Connection	PMv	PMd	PMv -> PMd	0.0219207700351382	0.99571206372222	NaN	NaN
+24	Connection	PMv	M1	PMv -> M1	-0.92818708201293	1	NaN	NaN
+24	Connection	M1	PMd	M1 -> PMd	0.33681643749067	0.999424204167076	NaN	NaN
+24	Connection	M1	PMv	M1 -> PMv	-0.176816518299837	0.999999993153184	NaN	NaN
+24	Effect	move	SPL	move -> SPL	0.195419533842522	0.770954767359363	NaN	NaN
+24	Effect	move	aIPS	move -> aIPS	1.27061236363987	0.999999938792745	NaN	NaN
+24	Effect	move	PMd	move -> PMd	2.69152321147752	0.999999999930543	NaN	NaN
+24	Effect	move	PMv	move -> PMv	-1.18672997922332	0.999982542412584	NaN	NaN
+24	Effect	visible	SPL	visible -> SPL	-0.0885803747173017	0.999658583200967	NaN	NaN
+24	Effect	visible	aIPS	visible -> aIPS	0.891760797063581	0.999343656266905	NaN	NaN
+24	Effect	visible	PMd	visible -> PMd	2.44683409094399	1	NaN	NaN
+24	Effect	visible	PMv	visible -> PMv	0.575198891930433	0.997114814773116	NaN	NaN
+24	Modulation	move	SPL -> PMd	move -> (SPL -> PMd)	-4.27448382626252	1	NaN	NaN
+24	Modulation	move	aIPS -> PMv	move -> (aIPS -> PMv)	1.28231579468635	0.999999958177624	NaN	NaN
+24	Modulation	move	PMd -> SPL	move -> (PMd -> SPL)	0.177749039086496	0.99999149180253	NaN	NaN
+24	Modulation	move	PMv -> aIPS	move -> (PMv -> aIPS)	-1.68653628080428	0.999999812604645	NaN	NaN
+24	Modulation	move	PMd -> M1	move -> (PMd -> M1)	1.97634873792731	0.999999999951939	NaN	NaN
+24	Modulation	move	PMv -> M1	move -> (PMv -> M1)	-0.949550726328484	0.999996790729314	NaN	NaN
+24	Modulation	move	SPL -> SPL	move -> (SPL -> SPL)	0.394063096347187	0.965866273747389	NaN	NaN
+24	Modulation	move	aIPS -> aIPS	move -> (aIPS -> aIPS)	-1.32667744580144	0.885680041619832	NaN	NaN
+24	Modulation	move	PMd -> PMd	move -> (PMd -> PMd)	-2.20623861521775	0.999999999999977	NaN	NaN
+24	Modulation	move	PMv -> PMv	move -> (PMv -> PMv)	-0.778144007582855	0.529935779530214	NaN	NaN
+24	Modulation	move	M1 -> M1	move -> (M1 -> M1)	1.59529359978785	0.998378170055843	NaN	NaN
+24	Modulation	visible	SPL -> PMd	visible -> (SPL -> PMd)	-2.56475024021414	1	NaN	NaN
+24	Modulation	visible	aIPS -> PMv	visible -> (aIPS -> PMv)	-0.630382421086682	0.999891846629904	NaN	NaN
+24	Modulation	visible	PMd -> SPL	visible -> (PMd -> SPL)	0.98303699484073	0.999999999028254	NaN	NaN
+24	Modulation	visible	PMv -> aIPS	visible -> (PMv -> aIPS)	0.318807436988817	0.553484281920373	NaN	NaN
+24	Modulation	visible	PMd -> M1	visible -> (PMd -> M1)	-0.290683308778662	0.968688994210196	NaN	NaN
+24	Modulation	visible	PMv -> M1	visible -> (PMv -> M1)	0.286885882514429	0.999102073598408	NaN	NaN
+24	Modulation	visible	SPL -> SPL	visible -> (SPL -> SPL)	0.135163086652903	0.99997571249992	NaN	NaN
+24	Modulation	visible	aIPS -> aIPS	visible -> (aIPS -> aIPS)	-0.459258407634579	0.997987601721795	NaN	NaN
+24	Modulation	visible	PMd -> PMd	visible -> (PMd -> PMd)	-2.26566858023871	1	NaN	NaN
+24	Modulation	visible	PMv -> PMv	visible -> (PMv -> PMv)	-0.960636431143545	0.882053847286695	NaN	NaN
+24	Modulation	visible	M1 -> M1	visible -> (M1 -> M1)	0.0625792999095364	0.60817920744672	NaN	NaN
+24	Modulation	interaction	SPL -> PMd	interaction -> (SPL -> PMd)	2.70847553054793	0.999999999999338	NaN	NaN
+24	Modulation	interaction	aIPS -> PMv	interaction -> (aIPS -> PMv)	0.1978385609918	0.51114631988311	NaN	NaN
+24	Modulation	interaction	PMd -> SPL	interaction -> (PMd -> SPL)	-1.23066491277238	0.999999999998418	NaN	NaN
+24	Modulation	interaction	PMv -> aIPS	interaction -> (PMv -> aIPS)	-0.866680383720672	0.99515227141235	NaN	NaN
+24	Modulation	interaction	PMd -> M1	interaction -> (PMd -> M1)	0.278495816113122	0.531215856319489	NaN	NaN
+24	Modulation	interaction	PMv -> M1	interaction -> (PMv -> M1)	-0.0300024016679031	0.902853861968133	NaN	NaN
+24	Modulation	interaction	SPL -> SPL	interaction -> (SPL -> SPL)	-0.966853857934132	0.999999999999578	NaN	NaN
+24	Modulation	interaction	aIPS -> aIPS	interaction -> (aIPS -> aIPS)	0.533565763655581	0.99998492312069	NaN	NaN
+24	Modulation	interaction	PMd -> PMd	interaction -> (PMd -> PMd)	3.3571285726853	1	NaN	NaN
+24	Modulation	interaction	PMv -> PMv	interaction -> (PMv -> PMv)	1.29640079583643	0.75097998316744	NaN	NaN
+24	Modulation	interaction	M1 -> M1	interaction -> (M1 -> M1)	0.441428388967082	0.771124178667801	NaN	NaN

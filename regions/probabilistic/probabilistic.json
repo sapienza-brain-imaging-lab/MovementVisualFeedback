@@ -1,0 +1,55 @@
+{
+ "description": "Proportion of participants (out of 24) whose individual node includes each vertex of the left hemisphere (fsLR 32k), in the grayordinate space of the group-level maps; participants without an individual node (for whom the group-level node was used in the connectivity models) count as not including it.",
+ "nodes": {
+  "aSPL": {
+   "region": "lSPL",
+   "dcm_node": "SPL",
+   "participants": 24,
+   "individual_regions": 24,
+   "median_individual_vertices": 676,
+   "group_vertices": 462,
+   "max_probability": 0.96,
+   "vertices_in_half_or_more": 498
+  },
+  "aIPS": {
+   "region": "lAIP",
+   "dcm_node": "aIPS",
+   "participants": 24,
+   "individual_regions": 23,
+   "median_individual_vertices": 359,
+   "group_vertices": 344,
+   "max_probability": 0.79,
+   "vertices_in_half_or_more": 260
+  },
+  "PMd": {
+   "region": "lPMd",
+   "dcm_node": "PMd",
+   "participants": 24,
+   "individual_regions": 24,
+   "median_individual_vertices": 306,
+   "group_vertices": 260,
+   "max_probability": 0.92,
+   "vertices_in_half_or_more": 283
+  },
+  "PMv": {
+   "region": "lPMv",
+   "dcm_node": "PMv",
+   "participants": 24,
+   "individual_regions": 22,
+   "median_individual_vertices": 212,
+   "group_vertices": 135,
+   "max_probability": 0.88,
+   "vertices_in_half_or_more": 157
+  },
+  "M1": {
+   "region": "lM1",
+   "dcm_node": "M1",
+   "participants": 24,
+   "individual_regions": 24,
+   "median_individual_vertices": 287,
+   "group_vertices": 179,
+   "max_probability": 0.88,
+   "vertices_in_half_or_more": 250
+  }
+ }
+}

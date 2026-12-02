@@ -1,0 +1,6 @@
+file	label_in_paper	definition	dcm_node
+space-fsLR_desc-lSPL_mask.dscalar.nii	left aSPL	intersection of the main effects of movement and hand visual feedback	SPL
+space-fsLR_desc-lAIP_mask.dscalar.nii	left aIPS	intersection of the main effects of movement and hand visual feedback	aIPS
+space-fsLR_desc-lPMd_mask.dscalar.nii	left PMd	intersection of the main effects of movement and hand visual feedback	PMd
+space-fsLR_desc-lPMv_mask.dscalar.nii	left PMv	intersection of the main effects of movement and hand visual feedback	PMv
+space-fsLR_desc-lM1_mask.dscalar.nii	left M1	main effect of movement	M1

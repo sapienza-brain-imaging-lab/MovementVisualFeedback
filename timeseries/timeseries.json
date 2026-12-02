@@ -1,0 +1,11 @@
+{
+ "RepetitionTime": 0.8,
+ "columns": {
+  "aSPL": "lSPL",
+  "aIPS": "lAIP",
+  "PMd": "lPMd",
+  "PMv": "lPMv",
+  "M1": "lM1"
+ },
+ "description": "First eigenvariate of each node of the connectivity models (unsmoothed data, the four runs concatenated), as entered in the dynamic causal models (DCM.Y.y), after regressing out the effects of no interest (error trials, nuisance regressors) and, in the desc-dcmKin files (models with the suffix KinVisM1), also the two kinematic regressors (kinGrasp, kinCurvature; not orthogonalized); the inputs give the onset and duration (s, from the start of the concatenated series) of every trial of the three conditions that enter the models (MI, SV, MV), as sampled in the inputs of the models (time bins of 0.05 s), the same for both sets of time series."
+}
